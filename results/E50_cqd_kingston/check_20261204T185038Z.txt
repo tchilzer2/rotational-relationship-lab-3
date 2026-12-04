@@ -1,0 +1,9 @@
+Chilzer QPU Doctor - check of ibm_kingston
+  qubits checked as sentinels : 156 of 156
+  known answer (class number 2): 151 of 154 clean patches, median distance from exact 0.056
+  median sentinel leak        : 0.038 (flag at 0.100)
+  healthy                     : 143
+  readout faults (7)         : [73, 92, 112, 113, 121, 130, 146]
+  phase faults (6)           : [6, 87, 102, 127, 131, 149]
+  not visible in the listed calibration: [6, 73, 87, 102, 127, 130, 149]
+  Next: `cqd diagnose` explains the phase faults (crosstalk, frequency drift or noise); `cqd avoid` lists the qubits to keep circuits off.
