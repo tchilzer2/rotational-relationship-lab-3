@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work or the Chilzer QPU Doctor, please cite it as below."
+title: "Rotational Relationship Lab, part 3: the Chilzer State Engine (Phase 7) and the Chilzer QPU Doctor"
+version: "v0.1.1"
+date-released: 2026-12-04
+doi: 10.5281/zenodo.24847073
+url: "https://github.com/tchilzer2/rotational-relationship-lab-3"
+repository-code: "https://github.com/tchilzer2/rotational-relationship-lab-3"
+type: software
+authors:
+  - family-names: "Chilzer"
+    given-names: "Thomas Michael"
+    name-suffix: "Jr."
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - quantum computing
+  - qubit health
+  - frequency drift
+  - benchmarking
+  - Chilzer State Engine
+  - Chilzer QPU Doctor
+references:
+  - type: software
+    title: "Rotational Relationship Lab, part 2: the Chilzer State Engine (Phases 5-6)"
+    doi: 10.5281/zenodo.24791734
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."
+  - type: software
+    title: "Rotational Relationship Lab (part 1, Phases 1-4)"
+    doi: 10.5281/zenodo.24737534
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."

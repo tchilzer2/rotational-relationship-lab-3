@@ -1,7 +1,7 @@
 # Rotational Relationship Lab, Part 3: the Chilzer State Engine (Phase 7) and the Chilzer QPU Doctor
 
 **Thomas Michael Chilzer Jr.** · written with Claude (Anthropic) · hardware: IBM Heron r2 (ibm_fez, ibm_kingston,
-ibm_marrakesh), 2026-12-04
+ibm_marrakesh), 2026-12-04 · DOI [10.5281/zenodo.24847073](https://doi.org/10.5281/zenodo.24847073)
 
 Phase 7 asked whether the Chilzer State Engine's built-in check can test a whole quantum chip, qubit by qubit, in one
 job. It can. The answer became software: the **Chilzer QPU Doctor** (`cqd`), per-qubit health and frequency-drift
@@ -52,7 +52,7 @@ Full record: [`RESULTS_PHASE7.md`](RESULTS_PHASE7.md). Predictions: [`PREDICTION
 | `experiments/` | the Phase 7 experiment scripts (E46, E48, E49), the final analysis, the chart scripts and the document checker |
 | `results/` | raw counts, job plans, calibration and scores for every hardware job; `PHASE7_final_analysis.json` holds every number quoted |
 | `charts/` | the figures |
-| `lab/` | engine and tiling code used by the experiment scripts |
+| `lab/` | engine and tiling code used by the experiment scripts (`core.py`, `qfields.py` and `record.py` are shared with Part 2 unchanged, and were published there under MIT) |
 | `tests/` | `python tests/test_cqd.py` and `python tests/test_tiling.py` |
 
 **Check it yourself.** `python experiments/phase7_final_analysis.py` rebuilds every number from the stored data
@@ -81,6 +81,11 @@ reviewed by the author. Details: [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md).
 
 Contact: https://github.com/tchilzer2 · tchilzer2@gmail.com · Discord: lightsoldier1779
 · community server: https://discord.gg/TWa6tRzSux
+
+## Cite
+
+Chilzer, Thomas Michael Jr. *Rotational Relationship Lab, part 3: the Chilzer State Engine (Phase 7) and the Chilzer
+QPU Doctor*, v0.1.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.24847073 (see `CITATION.cff`)
 
 Earlier parts: Part 1 (Phases 1–4) https://doi.org/10.5281/zenodo.24737534 · Part 2 (Phases 5–6)
 https://doi.org/10.5281/zenodo.24791734 · node constraints https://doi.org/10.5281/zenodo.24639104
