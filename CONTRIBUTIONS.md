@@ -24,6 +24,11 @@ None yet. You can be the first: see "An open invitation" in [`cqd/README.md`](cq
   work as ours.
 * **Prefer not to be named?** Say so and you will be listed as "anonymous contributor", or not at all.
 
+**Code.** The project does not accept code contributions. If you have an improvement in mind, describe it in an
+issue; if it is adopted, it will be implemented in the project and you will be credited by name for the idea.
+Contributions of any kind create no claim to payment; the author may, at his sole discretion, offer compensation for a
+contribution, but does not promise it.
+
 Share your contribution as a GitHub issue at https://github.com/tchilzer2/rotational-relationship-lab-3/issues or in
 `#chip-reports` on the community server (https://discord.gg/TWa6tRzSux).
 
