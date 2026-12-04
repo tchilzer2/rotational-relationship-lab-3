@@ -1,0 +1,2 @@
+[console_scripts]
+cqd = cqd.cli:main
