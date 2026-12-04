@@ -100,6 +100,7 @@ the author. Builds on: the quantum Fourier transform, phase oracles, Ramsey and 
 readout mitigation, symmetry verification, and Qiskit.
 
 Contact: https://github.com/tchilzer2 · tchilzer2@gmail.com · Discord: lightsoldier1779
+· community server: https://discord.gg/TWa6tRzSux
 
 Cite: Rotational Relationship Lab, Part 3 (Phase 7). Earlier parts: https://doi.org/10.5281/zenodo.24737534 and
 https://doi.org/10.5281/zenodo.24791734.

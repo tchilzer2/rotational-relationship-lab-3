@@ -10,6 +10,7 @@ Any commercial use of this work, or any income derived from it, requires a priva
 
 — Thomas Michael Chilzer Jr. (LightSoldier7 / LS7). Thomas Michael Chilzer Jr. received no institutional funding for this
 work. The author declares no conflicts of interest. Correspondence: https://github.com/tchilzer2 · tchilzer2@gmail.com · Discord: lightsoldier1779
+· community server: https://discord.gg/TWa6tRzSux
 
 Adapted from the author's clause first published on April 14, 2026 (https://doi.org/10.5281/zenodo.19607560).
 
