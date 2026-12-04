@@ -196,7 +196,7 @@ def compare_runs(runs):
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
-    if cmd in ("plan", "run"):
+    if cmd in ("plan", "run", "fetch"):
         from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
         service = QiskitRuntimeService()
         backend = service.backend(sys.argv[2])
@@ -206,13 +206,18 @@ if __name__ == "__main__":
             print(f"{k:9s} qubits used={len({c.find_bit(q).index for i in c.data for q in i.qubits}):3d} "
                   f"cz={c.count_ops().get('cz', 0):4d} depth={c.depth():3d} clbits={c.num_clbits:3d} isa_problems={len(bad)}")
         print("rounds", [len(r) for r in meta["rounds"]], "uncovered", meta["uncovered"], "block cz", meta["block_cz"])
-        if cmd == "run":
+    if cmd in ("run", "fetch"):
             tag = sys.argv[3]
-            shots = int(sys.argv[4]) if len(sys.argv) > 4 else 4096
             names = list(circs)
             snap = snapshot(backend)
-            job = SamplerV2(mode=backend).run([circs[k] for k in names], shots=shots)
-            print("submitted job", job.job_id(), flush=True)
+            if cmd == "run":
+                shots = int(sys.argv[4]) if len(sys.argv) > 4 else 4096
+                job = SamplerV2(mode=backend).run([circs[k] for k in names], shots=shots)
+                print("submitted job", job.job_id(), flush=True)
+            else:   # collect a job already submitted by `run` (same deterministic circuits; snapshot taken now)
+                job = service.job(sys.argv[4])
+                shots = 4096
+                snap["note"] = "calibration snapshot taken at fetch time, not at submission"
             res = job.result()
             counts = {k: res[i].data[list(res[i].data.keys())[0]].get_counts() for i, k in enumerate(names)}
             usage = None

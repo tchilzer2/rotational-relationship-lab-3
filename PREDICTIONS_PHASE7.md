@@ -61,3 +61,36 @@ shots). Plan: E46 on 3 machines, then E47 on 3 machines, about 70–120 s in all
 The Chilzer State Engine, the Auxiliary Control and Theorem 2 are Thomas Michael Chilzer Jr.'s. The question of
 whether the two Phase 6 faulty qubits show up again (E46e) is his. Design, code and analysis: Claude (Anthropic,
 Claude Opus 5.5).
+
+---
+
+# E48: why do the witness-flagged sentinels flip? (added after E46 fez and kingston, before any E48 job)
+
+**What E46 showed first.** On ibm_fez 20 qubits, and on ibm_kingston 6, were flagged by the witness while their own
+readout check was clean (e0, e1 < 0.10). The sentinel waits only about 1.5 µs (the block's scheduled duration,
+1.488 µs), so ordinary dephasing with T2 of 30–360 µs predicts leaks below about 0.03. Leaks of 0.10–0.93 need
+another cause. Two candidates: (1) the **neighbours**: the live gates of nearby blocks shift the sentinel's phase
+(spectator crosstalk); (2) the qubit's **own** frequency or noise during the wait.
+
+**Design** (`experiments/e48_why.py`, one job per machine; Thomas approved on 2026-12-04):
+* targets: every witness-only flagged qubit of the machine's E46 scan, plus 10 healthy controls (lowest-numbered
+  sentinels with E46 leak below the median and e0 < 0.02);
+* `quiet_free`: the qubit waits the same time alone: H, delay 1.536 µs, H. The chip is split into its two colour
+  classes (no two coupled qubits in one class), so every neighbour sits in |0>. This covers all 156 qubits;
+* `quiet_echo`: the same with an X in the middle of the wait (a spin echo; it cancels a steady phase drift);
+* `active_free`: each target's E46 patch re-run as in E46; `active_echo`: the same with the sentinel's spin echo;
+* `cal_0`, `cal_1`: the standard readout check. All ideal outcomes are 0 (checked exactly in simulation).
+
+**Classification of each flagged qubit:** source = "neighbours" if quiet_free < 0.10, otherwise "own"; fixable =
+echo brings the leak below 0.10 (active_echo for "neighbours", quiet_echo for "own").
+
+| ID | Prediction | Fails if |
+|---|---|---|
+| E48a | **Most flags come from the neighbours.** >= 50% of the witness-only qubits have quiet_free < 0.10, and the machine's median quiet_free leak (all 156 qubits) is <= its E46 median leak. | < 50%, or the quiet median is higher |
+| E48b | **Most of it is a steady phase shift an echo cancels.** >= 50% of the witness-only qubits have active_echo < 0.10. | < 50% |
+| E48c | **The flags persist** (hours later, same patches): >= 70% of the witness-only qubits have active_free >= 0.10 again. | < 70% |
+| E48d | **Controls stay clean:** >= 90% of the healthy controls are below 0.10 in all four conditions. | < 90% |
+
+Exploratory: the count of each type (neighbours/own x echo fixes/does not), and the quiet map of all 156 qubits.
+
+**Budget:** about 17 s per machine (14 circuits x 4,096 shots on ibm_fez).

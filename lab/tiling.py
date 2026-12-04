@@ -228,3 +228,89 @@ def mitigate(p: np.ndarray, e0, e1) -> np.ndarray:
 
 def dump(qc: QuantumCircuit) -> str:
     return qasm2.dumps(qc)
+
+
+# ---------------- Phase 7, E48: why do flagged sentinels flip? ----------------
+
+def two_coloring(edges, n_qubits):
+    """Heavy-hex is bipartite: colour 0/1 so that no two coupled qubits share a colour."""
+    adj = _adj(edges, n_qubits)
+    col = {}
+    for start in range(n_qubits):
+        if start in col:
+            continue
+        col[start] = 0
+        stack = [start]
+        while stack:
+            q = stack.pop()
+            for w in adj[q]:
+                if w not in col:
+                    col[w] = 1 - col[q]; stack.append(w)
+                elif col[w] == col[q]:
+                    raise ValueError("graph is not bipartite")
+    return [sorted(q for q in col if col[q] == c) for c in (0, 1)]
+
+
+def ramsey_circuit(n_qubits: int, qubits: list, half_dt: int, echo: bool) -> QuantumCircuit:
+    """'Quiet' sentinel test: the listed qubits run H, wait 2*half_dt [X in the middle if echo], H, measure; every
+    other qubit stays in |0> (so no neighbour is active or in superposition when the qubits are one colour class).
+    Ideal outcome 0 in both variants."""
+    qc = QuantumCircuit(n_qubits, len(qubits))
+    native_h(qc, qubits)
+    qc.delay(half_dt, qubits, unit="dt")
+    if echo:
+        qc.x(qubits)
+    qc.delay(half_dt, qubits, unit="dt")
+    native_h(qc, qubits)
+    qc.measure(qubits, range(len(qubits)))
+    return qc
+
+
+def round_circuit_echo(n_qubits: int, patches: list, block: QuantumCircuit, half_dt: int) -> QuantumCircuit:
+    """As round_circuit, but each sentinel runs delay, X, delay while its block runs (a spin echo; ideal parity 0)."""
+    qc = QuantumCircuit(n_qubits, N * len(patches))
+    sent = [s for s, _ in patches]
+    allq = sorted({q for s, b in patches for q in (s, *b)})
+    gates = block.remove_final_measurements(inplace=False)
+    mm = measmap(block)
+    native_h(qc, sent)
+    qc.barrier(allq)
+    qc.delay(half_dt, sent, unit="dt")
+    qc.x(sent)
+    qc.delay(half_dt, sent, unit="dt")
+    for s, blk in patches:
+        qc.compose(gates, qubits=list(blk), inplace=True)
+    qc.barrier(allq)
+    native_h(qc, sent)
+    for i, (s, blk) in enumerate(patches):
+        qc.measure(s, N * i)
+        for j in range(3):
+            qc.measure(blk[mm[j]], N * i + 1 + j)
+    return qc
+
+
+def pack(patches: list, tries: int = 2000, seed: int = 11) -> list:
+    """Put patches (s, block) into as few rounds as possible with no shared qubit inside a round (randomized greedy,
+    keeps the fewest rounds; deterministic for a given seed)."""
+    rng = random.Random(seed)
+    best = _pack_once(patches)
+    for _ in range(tries):
+        order = list(patches)
+        rng.shuffle(order)
+        r = _pack_once(order)
+        if len(r) < len(best):
+            best = r
+    return best
+
+
+def _pack_once(patches: list) -> list:
+    rounds = []
+    for p in patches:
+        qs = {p[0], *p[1]}
+        for r in rounds:
+            if not (qs & r["used"]):
+                r["patches"].append(p); r["used"] |= qs
+                break
+        else:
+            rounds.append(dict(patches=[p], used=set(qs)))
+    return [r["patches"] for r in rounds]
