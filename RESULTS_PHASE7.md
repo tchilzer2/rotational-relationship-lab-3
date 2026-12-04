@@ -20,7 +20,7 @@ the answer into software.
   check, no misses). Repeat readings of the same qubit agreed (r = 0.984–0.998); tiling did not disturb a patch.
 * **The scan sees faults a readout check cannot.** 34 qubits on the three chips (20, 6 and 8 in the first scans) had
   clean readout but lost their phase. Follow-up tests on real hardware traced them: **18 are frequency drifts**
-  (offsets of about 18–291 kHz, measured; a spin echo cancels them), 9 are noise an echo cannot cancel, 6 are
+  (offsets of 18.5–290.5 kHz, measured; a spin echo cancels them), 9 are noise an echo cannot cancel, 6 are
   crosstalk from neighbouring gates, 1 fails even without waiting.
 * **Qubits change within an hour.** On ibm_kingston, four scans over 2.6 hours found 9 qubits faulty every time and 8
   that came and went (including 4 that spiked together at 18:50 and were normal 40 minutes later).
@@ -61,12 +61,12 @@ the answer into software.
   readout 0.078, just under the readout line) and 75 (a frequency drift, 52 kHz in E49); marrakesh 138 (drift,
   86.5 kHz), 26 (noise) and 25. The prediction called a sentinel healthy from its readout alone, which proved too
   narrow. The second half held on every chip: |Spearman(block TV, sentinel leak)| was 0.14, 0.12 and 0.25 (< 0.3).
-* **E46e (fez q123, marrakesh q39).** fez q123, faulty in Phase 6, is healthy now (leak 0.029 and 0.035, e0 ≤ 0.004):
+* **E46e (fez q123, marrakesh q39).** fez q123, faulty in Phase 6, is healthy now (leak 0.029 and 0.035, e0 under 0.005):
   repaired or recalibrated. marrakesh q39 read 0.115 and 0.107 in E46, just under marrakesh's flag line (0.123, twice
   its median), and 0.139 and 0.125 in E47 (flagged) with clean readout: still elevated, near the line.
 * **E47 (fez, marrakesh).** The per-qubit picture repeated on all three chips (r = 0.80, 0.97, 0.70), but the flag
   lists overlapped 0.47 and 0.43 (needed 0.5). Most flags that did not repeat sat near the line (section 4).
-* **E48a (all three).** Only 20%, 17% and 12% of the phase-only qubits were clean when alone: the cause was mostly the
+* **E48a (all three).** Only 20%, 17% and 12.5% of the phase-only qubits were clean when alone: the cause was mostly the
   qubit itself, not its neighbours. This failure led to E49 and the drift finding.
 * **E48b (marrakesh).** Only 1 of 8 was fixed by an echo; marrakesh's flags are mostly noise.
 * **E49b (marrakesh).** The sine law predicted the longest wait for 2 of 3 targets (needed 70%).
@@ -153,7 +153,7 @@ Cells: status, sentinel leak.
 | 73 | · 0.06 | **R 0.25** | · 0.06 | · 0.04 | 18:50 only (readout 0.02 → 0.20 → 0.02) |
 | 87 | · 0.06 | **b 0.14** | · 0.07 | · 0.08 | 18:50 only |
 | 102 | · 0.05 | **P 0.22** | · 0.05 | · 0.06 | 18:50 only |
-| 45 | **P 0.26** | · 0.06 | · 0.04 | · 0.08 | 17:15 only (a drift, 23 kHz in E49, that went away) |
+| 45 | **P 0.26** | · 0.06 | · 0.04 | · 0.08 | 17:15 only (a drift by E48, already small in E49) |
 | 78 | **b 0.10** | · 0.05 | · 0.06 | · 0.04 | 17:15 only |
 | 120 | **b 0.11** | · 0.04 | · 0.09 | · 0.08 | 17:15 only |
 | 101 | b 0.11 | · 0.03 | b 0.11 | · 0.03 | see 4.4 |

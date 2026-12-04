@@ -79,15 +79,15 @@ def chip_map(rep: dict, edges, path: Path, title: str):
                        edgecolor={"readout fault": "#f47230", "phase fault": "#00b894", "borderline": "#8a8a8a"}[v["status"]])
             ax.annotate(str(q), pos[q], xytext=(0, 11), textcoords="offset points", ha="center", fontsize=8)
     from matplotlib.lines import Line2D
-    h = [Line2D([], [], marker="o", ls="", ms=9, color=ramp[i], label=l)
-         for i, l in ((0, "leak < 0.03"), (2, "0.05-0.075"), (4, "0.10-0.20"), (6, "> 0.40"))]
+    labels = ["leak < 0.03", "0.03-0.05", "0.05-0.075", "0.075-0.10", "0.10-0.20", "0.20-0.40", "> 0.40"]
+    h = [Line2D([], [], marker="o", ls="", ms=9, color=ramp[i], label=l) for i, l in enumerate(labels)]
     h += [Line2D([], [], marker="o", ls="", ms=13, mfc="none", mec="#f47230", mew=2, label="readout fault"),
           Line2D([], [], marker="o", ls="", ms=13, mfc="none", mec="#00b894", mew=2, label="phase fault"),
           Line2D([], [], marker="o", ls="", ms=13, mfc="none", mec="#8a8a8a", mew=2, label="borderline")]
-    fig.legend(handles=h, loc="lower center", ncol=4, frameon=False, fontsize=9)
+    fig.legend(handles=h, loc="lower center", ncol=5, frameon=False, fontsize=9)
     ax.set_title(title, loc="left", fontsize=11)
     ax.set_aspect("equal"); ax.axis("off")
-    fig.tight_layout(rect=(0, 0.08, 1, 1))
+    fig.tight_layout(rect=(0, 0.11, 1, 1))
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=140)
     plt.close(fig)
