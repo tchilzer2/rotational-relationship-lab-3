@@ -1,0 +1,1913 @@
+{
+ "verdicts": {
+  "total": 51,
+  "passed": 38,
+  "failed": 13,
+  "failures": [
+   "E46b ibm_fez",
+   "E46e ibm_fez",
+   "E46b ibm_marrakesh",
+   "E46e ibm_marrakesh",
+   "E47 ibm_fez",
+   "E47 ibm_marrakesh",
+   "E48a ibm_fez",
+   "E48a ibm_kingston",
+   "E48a ibm_marrakesh",
+   "E48b ibm_marrakesh",
+   "E49c ibm_fez",
+   "E49b ibm_marrakesh",
+   "E50d ibm_kingston"
+  ],
+  "table": [
+   {
+    "id": "E46a",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E46b",
+    "machine": "ibm_fez",
+    "passed": false
+   },
+   {
+    "id": "E46c",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E46d",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E46f",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E46g",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E46e",
+    "machine": "ibm_fez",
+    "passed": false
+   },
+   {
+    "id": "E46a",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46b",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46c",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46d",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46f",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46g",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E46a",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E46b",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E46c",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E46d",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E46f",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E46g",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E46e",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E47",
+    "machine": "ibm_fez",
+    "passed": false
+   },
+   {
+    "id": "E47",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E47",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E48a",
+    "machine": "ibm_fez",
+    "passed": false
+   },
+   {
+    "id": "E48b",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E48c",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E48d",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E48a",
+    "machine": "ibm_kingston",
+    "passed": false
+   },
+   {
+    "id": "E48b",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E48c",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E48d",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E48a",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E48b",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E48c",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E48d",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E49a",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E49b",
+    "machine": "ibm_fez",
+    "passed": true
+   },
+   {
+    "id": "E49c",
+    "machine": "ibm_fez",
+    "passed": false
+   },
+   {
+    "id": "E49a",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E49b",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E49c",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E49a",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E49b",
+    "machine": "ibm_marrakesh",
+    "passed": false
+   },
+   {
+    "id": "E49c",
+    "machine": "ibm_marrakesh",
+    "passed": true
+   },
+   {
+    "id": "E50a",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E50b",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E50c",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E50d",
+    "machine": "ibm_kingston",
+    "passed": false
+   },
+   {
+    "id": "E51a",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E51b",
+    "machine": "ibm_kingston",
+    "passed": true
+   },
+   {
+    "id": "E51c",
+    "machine": "ibm_kingston",
+    "passed": true
+   }
+  ]
+ },
+ "jobs": {
+  "count": 14,
+  "all_after_predictions": true,
+  "min_margin_seconds": 15,
+  "qpu_seconds_total": 176,
+  "list": [
+   {
+    "experiment": "E46",
+    "backend": "ibm_fez",
+    "job_id": "dc9f5io6hquc73a5u4hg",
+    "created_utc": "2026-12-04T17:05:15.447712Z",
+    "finished_utc": "2026-12-04T17:07:31.51698Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.573,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 873
+   },
+   {
+    "experiment": "E46",
+    "backend": "ibm_kingston",
+    "job_id": "dc9fa9caia7s73eppjr0",
+    "created_utc": "2026-12-04T17:15:18.240709Z",
+    "finished_utc": "2026-12-04T17:15:37.167231Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.675,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 1476
+   },
+   {
+    "experiment": "E46",
+    "backend": "ibm_marrakesh",
+    "job_id": "dc9f7086hquc73a5u6h0",
+    "created_utc": "2026-12-04T17:08:18.063148Z",
+    "finished_utc": "2026-12-04T17:27:14.073158Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.958,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 1056
+   },
+   {
+    "experiment": "E47",
+    "backend": "ibm_fez",
+    "job_id": "dc9h9iq47qes73bjkdm0",
+    "created_utc": "2026-12-04T19:30:19.708708Z",
+    "finished_utc": "2026-12-04T19:31:02.854672Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.573,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 9578
+   },
+   {
+    "experiment": "E47",
+    "backend": "ibm_kingston",
+    "job_id": "dc9ha0co36ts73d2lu30",
+    "created_utc": "2026-12-04T19:31:13.349127Z",
+    "finished_utc": "2026-12-04T19:32:56.585859Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.675,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 9631
+   },
+   {
+    "experiment": "E47",
+    "backend": "ibm_marrakesh",
+    "job_id": "dc9hascaia7s73eptdo0",
+    "created_utc": "2026-12-04T19:33:05.830178Z",
+    "finished_utc": "2026-12-04T19:38:03.91477Z",
+    "qpu_charge_seconds": 12,
+    "circuits_execution_seconds": 9.958,
+    "predictions_commit_utc": "2026-12-04T16:50:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 9744
+   },
+   {
+    "experiment": "E48",
+    "backend": "ibm_fez",
+    "job_id": "dc9fdnq47qes73bjgur0",
+    "created_utc": "2026-12-04T17:22:39.173114Z",
+    "finished_utc": "2026-12-04T17:23:02.385141Z",
+    "qpu_charge_seconds": 17,
+    "circuits_execution_seconds": 14.901,
+    "predictions_commit_utc": "2026-12-04T17:22:19+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 20
+   },
+   {
+    "experiment": "E48",
+    "backend": "ibm_kingston",
+    "job_id": "dc9fdno6hquc73a5uhr0",
+    "created_utc": "2026-12-04T17:22:39.11331Z",
+    "finished_utc": "2026-12-04T17:23:05.488917Z",
+    "qpu_charge_seconds": 17,
+    "circuits_execution_seconds": 15.055,
+    "predictions_commit_utc": "2026-12-04T17:22:19+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 20
+   },
+   {
+    "experiment": "E48",
+    "backend": "ibm_marrakesh",
+    "job_id": "dc9fg6saia7s73eppvr0",
+    "created_utc": "2026-12-04T17:27:55.46436Z",
+    "finished_utc": "2026-12-04T17:29:44.933018Z",
+    "qpu_charge_seconds": 15,
+    "circuits_execution_seconds": 13.218,
+    "predictions_commit_utc": "2026-12-04T17:22:19+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 336
+   },
+   {
+    "experiment": "E49",
+    "backend": "ibm_fez",
+    "job_id": "dc9fjna47qes73bjhcjg",
+    "created_utc": "2026-12-04T17:35:26.024212Z",
+    "finished_utc": "2026-12-04T17:35:43.256768Z",
+    "qpu_charge_seconds": 11,
+    "circuits_execution_seconds": 8.548,
+    "predictions_commit_utc": "2026-12-04T17:35:11+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 15
+   },
+   {
+    "experiment": "E49",
+    "backend": "ibm_kingston",
+    "job_id": "dc9fju4aia7s73epq8i0",
+    "created_utc": "2026-12-04T17:35:52.364761Z",
+    "finished_utc": "2026-12-04T17:36:13.046001Z",
+    "qpu_charge_seconds": 11,
+    "circuits_execution_seconds": 8.635,
+    "predictions_commit_utc": "2026-12-04T17:35:11+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 41
+   },
+   {
+    "experiment": "E49",
+    "backend": "ibm_marrakesh",
+    "job_id": "dc9fk5a47qes73bjhdgg",
+    "created_utc": "2026-12-04T17:36:21.315681Z",
+    "finished_utc": "2026-12-04T17:36:55.644918Z",
+    "qpu_charge_seconds": 11,
+    "circuits_execution_seconds": 8.906,
+    "predictions_commit_utc": "2026-12-04T17:35:11+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 70
+   },
+   {
+    "experiment": "E50",
+    "backend": "ibm_kingston",
+    "job_id": "dc9gmrsaia7s73eps7b0",
+    "created_utc": "2026-12-04T18:50:23.061774Z",
+    "finished_utc": "2026-12-04T18:50:38.516693Z",
+    "qpu_charge_seconds": 11,
+    "circuits_execution_seconds": 8.599,
+    "predictions_commit_utc": "2026-12-04T18:50:05+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 18
+   },
+   {
+    "experiment": "E51",
+    "backend": "ibm_kingston",
+    "job_id": "dc9hiaso36ts73d2mge0",
+    "created_utc": "2026-12-04T19:48:59.351036Z",
+    "finished_utc": "2026-12-04T19:49:14.716432Z",
+    "qpu_charge_seconds": 11,
+    "circuits_execution_seconds": 8.599,
+    "predictions_commit_utc": "2026-12-04T19:48:42+00:00",
+    "created_after_predictions": true,
+    "margin_seconds": 17
+   }
+  ]
+ },
+ "E47_gap_hours": {
+  "ibm_fez": 2.42,
+  "ibm_kingston": 2.27,
+  "ibm_marrakesh": 2.41
+ },
+ "independent_check": {
+  "ibm_fez": {
+   "pearson": 0.8014,
+   "jaccard": 0.4688,
+   "stored_pearson": 0.8014,
+   "stored_jaccard": 0.4688,
+   "match": true
+  },
+  "ibm_kingston": {
+   "pearson": 0.9716,
+   "jaccard": 0.7692,
+   "stored_pearson": 0.9716,
+   "stored_jaccard": 0.7692,
+   "match": true
+  },
+  "ibm_marrakesh": {
+   "pearson": 0.6987,
+   "jaccard": 0.425,
+   "stored_pearson": 0.6987,
+   "stored_jaccard": 0.425,
+   "match": true
+  },
+  "E50": {
+   "max_leak_difference": 0.0
+  },
+  "E51": {
+   "max_leak_difference": 0.0
+  },
+  "E51_confirmation": {
+   "confirmed": [
+    92,
+    112,
+    113,
+    121,
+    127,
+    130,
+    131,
+    146,
+    149
+   ],
+   "cleared": [
+    6,
+    73,
+    87,
+    102
+   ],
+   "matches_tool": true
+  }
+ },
+ "scans": {
+  "E46 ibm_fez": {
+   "class2_share": 0.9735,
+   "median_tv": 0.0677,
+   "clean_patches": 151,
+   "e0_ge_010": 6,
+   "e0_ge_010_flagged": 6,
+   "repeat_pearson": 0.984,
+   "repeat_n": 31,
+   "median_leak": 0.0487,
+   "witness_flagged": 27,
+   "phase_only": [
+    0,
+    25,
+    32,
+    41,
+    49,
+    53,
+    58,
+    61,
+    62,
+    63,
+    65,
+    70,
+    75,
+    78,
+    82,
+    93,
+    126,
+    131,
+    149,
+    150
+   ],
+   "flagged_but_listed_healthy": [
+    0,
+    25,
+    32,
+    35,
+    49,
+    58,
+    61,
+    62,
+    63,
+    70,
+    73,
+    75,
+    78,
+    82,
+    93,
+    149,
+    150
+   ]
+  },
+  "E46 ibm_kingston": {
+   "class2_share": 0.9935,
+   "median_tv": 0.0567,
+   "clean_patches": 153,
+   "e0_ge_010": 6,
+   "e0_ge_010_flagged": 6,
+   "repeat_pearson": 0.9978,
+   "repeat_n": 31,
+   "median_leak": 0.0366,
+   "witness_flagged": 13,
+   "phase_only": [
+    45,
+    78,
+    101,
+    120,
+    130,
+    149
+   ],
+   "flagged_but_listed_healthy": [
+    45,
+    78,
+    101,
+    120,
+    127,
+    130,
+    149
+   ]
+  },
+  "E46 ibm_marrakesh": {
+   "class2_share": 1.0,
+   "median_tv": 0.0701,
+   "clean_patches": 97,
+   "e0_ge_010": 19,
+   "e0_ge_010_flagged": 19,
+   "repeat_pearson": 0.9983,
+   "repeat_n": 31,
+   "median_leak": 0.0614,
+   "witness_flagged": 31,
+   "phase_only": [
+    26,
+    62,
+    72,
+    78,
+    81,
+    100,
+    116,
+    138
+   ],
+   "flagged_but_listed_healthy": [
+    1,
+    30,
+    31,
+    45,
+    49,
+    50,
+    68,
+    70,
+    76,
+    78,
+    100,
+    126,
+    131
+   ]
+  },
+  "E47 ibm_fez": {
+   "class2_share": 0.9643,
+   "median_tv": 0.0613,
+   "clean_patches": 140,
+   "e0_ge_010": 6,
+   "e0_ge_010_flagged": 6,
+   "repeat_pearson": 0.9911,
+   "repeat_n": 31,
+   "median_leak": 0.0446,
+   "witness_flagged": 20,
+   "phase_only": [
+    0,
+    32,
+    53,
+    63,
+    67,
+    68,
+    70,
+    75,
+    76,
+    82,
+    150
+   ],
+   "flagged_but_listed_healthy": [
+    0,
+    32,
+    63,
+    67,
+    68,
+    70,
+    75,
+    76,
+    82,
+    149,
+    150
+   ]
+  },
+  "E47 ibm_kingston": {
+   "class2_share": 0.9817,
+   "median_tv": 0.0548,
+   "clean_patches": 164,
+   "e0_ge_010": 4,
+   "e0_ge_010_flagged": 4,
+   "repeat_pearson": 0.9982,
+   "repeat_n": 31,
+   "median_leak": 0.0352,
+   "witness_flagged": 10,
+   "phase_only": [
+    92,
+    101,
+    130,
+    131,
+    149
+   ],
+   "flagged_but_listed_healthy": [
+    101,
+    127,
+    130,
+    149
+   ]
+  },
+  "E47 ibm_marrakesh": {
+   "class2_share": 1.0,
+   "median_tv": 0.0693,
+   "clean_patches": 122,
+   "e0_ge_010": 13,
+   "e0_ge_010_flagged": 13,
+   "repeat_pearson": 0.9979,
+   "repeat_n": 31,
+   "median_leak": 0.061,
+   "witness_flagged": 26,
+   "phase_only": [
+    16,
+    30,
+    34,
+    39,
+    42,
+    43,
+    70,
+    78,
+    81,
+    114,
+    138
+   ],
+   "flagged_but_listed_healthy": [
+    16,
+    30,
+    31,
+    34,
+    39,
+    42,
+    43,
+    58,
+    65,
+    70,
+    78,
+    93,
+    114
+   ]
+  },
+  "E50 ibm_kingston": {
+   "class2_share": 0.9805,
+   "median_tv": 0.0557,
+   "clean_patches": 154,
+   "median_leak": 0.0381,
+   "cqd_version": "0.1.0"
+  },
+  "E51 ibm_kingston": {
+   "class2_share": 0.9752,
+   "median_tv": 0.0543,
+   "clean_patches": 161,
+   "median_leak": 0.037,
+   "cqd_version": "0.1.1"
+  }
+ },
+ "scan_ranges": {
+  "class2_share": [
+   0.9643,
+   1.0
+  ],
+  "median_tv": [
+   0.0543,
+   0.0701
+  ],
+  "repeat_pearson": [
+   0.984,
+   0.9983
+  ],
+  "readout_recall": true,
+  "whole_chip_scans": 8
+ },
+ "kingston_timeline": {
+  "order": [
+   {
+    "scan": "E46",
+    "created_utc": "2026-12-04T17:15:18.240709+00:00",
+    "tool": "experiment script"
+   },
+   {
+    "scan": "E50",
+    "created_utc": "2026-12-04T18:50:23.061774+00:00",
+    "tool": "Chilzer QPU Doctor"
+   },
+   {
+    "scan": "E47",
+    "created_utc": "2026-12-04T19:31:13.349127+00:00",
+    "tool": "experiment script"
+   },
+   {
+    "scan": "E51",
+    "created_utc": "2026-12-04T19:48:59.351036+00:00",
+    "tool": "Chilzer QPU Doctor"
+   }
+  ],
+  "rows": [
+   {
+    "qubit": 6,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "healthy",
+      "leak": 0.031,
+      "worst_readout": 0.011
+     },
+     "E50": {
+      "status": "phase fault",
+      "leak": 0.172,
+      "worst_readout": 0.011
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.023,
+      "worst_readout": 0.009
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.021,
+      "worst_readout": 0.011
+     }
+    }
+   },
+   {
+    "qubit": 45,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "phase fault",
+      "leak": 0.26,
+      "worst_readout": 0.018
+     },
+     "E50": {
+      "status": "healthy",
+      "leak": 0.062,
+      "worst_readout": 0.013
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.038,
+      "worst_readout": 0.011
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.079,
+      "worst_readout": 0.021
+     }
+    }
+   },
+   {
+    "qubit": 73,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "healthy",
+      "leak": 0.058,
+      "worst_readout": 0.023
+     },
+     "E50": {
+      "status": "readout fault",
+      "leak": 0.253,
+      "worst_readout": 0.199
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.056,
+      "worst_readout": 0.021
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.044,
+      "worst_readout": 0.017
+     }
+    }
+   },
+   {
+    "qubit": 78,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.101,
+      "worst_readout": 0.013
+     },
+     "E50": {
+      "status": "healthy",
+      "leak": 0.05,
+      "worst_readout": 0.017
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.057,
+      "worst_readout": 0.013
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.044,
+      "worst_readout": 0.011
+     }
+    }
+   },
+   {
+    "qubit": 87,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "healthy",
+      "leak": 0.059,
+      "worst_readout": 0.022
+     },
+     "E50": {
+      "status": "borderline",
+      "leak": 0.142,
+      "worst_readout": 0.094
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.067,
+      "worst_readout": 0.023
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.078,
+      "worst_readout": 0.022
+     }
+    }
+   },
+   {
+    "qubit": 92,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.156,
+      "worst_readout": 0.116
+     },
+     "E50": {
+      "status": "borderline",
+      "leak": 0.117,
+      "worst_readout": 0.102
+     },
+     "E47": {
+      "status": "borderline",
+      "leak": 0.104,
+      "worst_readout": 0.074
+     },
+     "E51": {
+      "status": "borderline",
+      "leak": 0.145,
+      "worst_readout": 0.141
+     }
+    }
+   },
+   {
+    "qubit": 101,
+    "flagged_in": 2,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.11,
+      "worst_readout": 0.024
+     },
+     "E50": {
+      "status": "healthy",
+      "leak": 0.031,
+      "worst_readout": 0.03
+     },
+     "E47": {
+      "status": "borderline",
+      "leak": 0.105,
+      "worst_readout": 0.022
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.03,
+      "worst_readout": 0.023
+     }
+    }
+   },
+   {
+    "qubit": 102,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "healthy",
+      "leak": 0.052,
+      "worst_readout": 0.06
+     },
+     "E50": {
+      "status": "phase fault",
+      "leak": 0.216,
+      "worst_readout": 0.072
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.054,
+      "worst_readout": 0.052
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.056,
+      "worst_readout": 0.057
+     }
+    }
+   },
+   {
+    "qubit": 112,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.507,
+      "worst_readout": 0.132
+     },
+     "E50": {
+      "status": "borderline",
+      "leak": 0.271,
+      "worst_readout": 0.135
+     },
+     "E47": {
+      "status": "borderline",
+      "leak": 0.474,
+      "worst_readout": 0.145
+     },
+     "E51": {
+      "status": "borderline",
+      "leak": 0.281,
+      "worst_readout": 0.14
+     }
+    }
+   },
+   {
+    "qubit": 113,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "readout fault",
+      "leak": 0.622,
+      "worst_readout": 0.195
+     },
+     "E50": {
+      "status": "readout fault",
+      "leak": 0.208,
+      "worst_readout": 0.186
+     },
+     "E47": {
+      "status": "readout fault",
+      "leak": 0.645,
+      "worst_readout": 0.273
+     },
+     "E51": {
+      "status": "readout fault",
+      "leak": 0.439,
+      "worst_readout": 0.319
+     }
+    }
+   },
+   {
+    "qubit": 120,
+    "flagged_in": 1,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.113,
+      "worst_readout": 0.058
+     },
+     "E50": {
+      "status": "healthy",
+      "leak": 0.039,
+      "worst_readout": 0.025
+     },
+     "E47": {
+      "status": "healthy",
+      "leak": 0.092,
+      "worst_readout": 0.034
+     },
+     "E51": {
+      "status": "healthy",
+      "leak": 0.08,
+      "worst_readout": 0.028
+     }
+    }
+   },
+   {
+    "qubit": 121,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "readout fault",
+      "leak": 0.195,
+      "worst_readout": 0.254
+     },
+     "E50": {
+      "status": "readout fault",
+      "leak": 0.218,
+      "worst_readout": 0.242
+     },
+     "E47": {
+      "status": "readout fault",
+      "leak": 0.227,
+      "worst_readout": 0.248
+     },
+     "E51": {
+      "status": "readout fault",
+      "leak": 0.207,
+      "worst_readout": 0.252
+     }
+    }
+   },
+   {
+    "qubit": 127,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "readout fault",
+      "leak": 0.202,
+      "worst_readout": 0.161
+     },
+     "E50": {
+      "status": "borderline",
+      "leak": 0.122,
+      "worst_readout": 0.088
+     },
+     "E47": {
+      "status": "borderline",
+      "leak": 0.137,
+      "worst_readout": 0.113
+     },
+     "E51": {
+      "status": "borderline",
+      "leak": 0.122,
+      "worst_readout": 0.1
+     }
+    }
+   },
+   {
+    "qubit": 130,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "phase fault",
+      "leak": 0.58,
+      "worst_readout": 0.083
+     },
+     "E50": {
+      "status": "readout fault",
+      "leak": 0.538,
+      "worst_readout": 0.194
+     },
+     "E47": {
+      "status": "phase fault",
+      "leak": 0.558,
+      "worst_readout": 0.037
+     },
+     "E51": {
+      "status": "phase fault",
+      "leak": 0.478,
+      "worst_readout": 0.038
+     }
+    }
+   },
+   {
+    "qubit": 131,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "borderline",
+      "leak": 0.137,
+      "worst_readout": 0.102
+     },
+     "E50": {
+      "status": "phase fault",
+      "leak": 0.449,
+      "worst_readout": 0.094
+     },
+     "E47": {
+      "status": "borderline",
+      "leak": 0.101,
+      "worst_readout": 0.088
+     },
+     "E51": {
+      "status": "phase fault",
+      "leak": 0.448,
+      "worst_readout": 0.098
+     }
+    }
+   },
+   {
+    "qubit": 146,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "readout fault",
+      "leak": 0.506,
+      "worst_readout": 0.507
+     },
+     "E50": {
+      "status": "readout fault",
+      "leak": 0.493,
+      "worst_readout": 0.487
+     },
+     "E47": {
+      "status": "readout fault",
+      "leak": 0.51,
+      "worst_readout": 0.507
+     },
+     "E51": {
+      "status": "readout fault",
+      "leak": 0.499,
+      "worst_readout": 0.5
+     }
+    }
+   },
+   {
+    "qubit": 149,
+    "flagged_in": 4,
+    "cells": {
+     "E46": {
+      "status": "phase fault",
+      "leak": 0.392,
+      "worst_readout": 0.012
+     },
+     "E50": {
+      "status": "phase fault",
+      "leak": 0.342,
+      "worst_readout": 0.011
+     },
+     "E47": {
+      "status": "phase fault",
+      "leak": 0.366,
+      "worst_readout": 0.011
+     },
+     "E51": {
+      "status": "phase fault",
+      "leak": 0.326,
+      "worst_readout": 0.01
+     }
+    }
+   }
+  ],
+  "flagged_in_all": [
+   92,
+   112,
+   113,
+   121,
+   127,
+   130,
+   131,
+   146,
+   149
+  ],
+  "flagged_once": [
+   6,
+   45,
+   73,
+   78,
+   87,
+   102,
+   120
+  ],
+  "flagged_some": [
+   101
+  ]
+ },
+ "plan_dependence": {
+  "plans_differ": true,
+  "each_plan_repeats_exactly": true,
+  "median_change_same_plan": 0.0049,
+  "median_change_between_plans": 0.0053,
+  "badly_faulty_qubits": [
+   113,
+   121,
+   130,
+   146,
+   149
+  ],
+  "healthy_sentinels_next_to_bad_in_one_plan_only": 11,
+  "their_median_shift_toward_bad_neighbour": -0.0011,
+  "mann_whitney_p": 0.797,
+  "largest": [
+   {
+    "qubit": 131,
+    "script_plan": 0.119,
+    "doctor_plan": 0.449,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": [
+     130
+    ]
+   },
+   {
+    "qubit": 113,
+    "script_plan": 0.634,
+    "doctor_plan": 0.323,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 112,
+    "script_plan": 0.49,
+    "doctor_plan": 0.276,
+    "bad_neighbour_script_plan": [
+     113
+    ],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 73,
+    "script_plan": 0.057,
+    "doctor_plan": 0.149,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 102,
+    "script_plan": 0.053,
+    "doctor_plan": 0.136,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 45,
+    "script_plan": 0.149,
+    "doctor_plan": 0.071,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 101,
+    "script_plan": 0.108,
+    "doctor_plan": 0.03,
+    "bad_neighbour_script_plan": [
+     121
+    ],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 6,
+    "script_plan": 0.027,
+    "doctor_plan": 0.096,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 130,
+    "script_plan": 0.569,
+    "doctor_plan": 0.508,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 127,
+    "script_plan": 0.17,
+    "doctor_plan": 0.122,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 87,
+    "script_plan": 0.063,
+    "doctor_plan": 0.11,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   },
+   {
+    "qubit": 149,
+    "script_plan": 0.379,
+    "doctor_plan": 0.334,
+    "bad_neighbour_script_plan": [],
+    "bad_neighbour_doctor_plan": []
+   }
+  ]
+ },
+ "causes": {
+  "by_cause": {
+   "frequency drift": {
+    "ibm_fez": [
+     {
+      "qubit": 0,
+      "quiet_free": 0.361,
+      "quiet_echo": 0.08,
+      "e0": 0.02,
+      "offset_khz": 78.2,
+      "waits_leak": [
+       0.017,
+       0.232,
+       0.441,
+       0.502
+      ]
+     },
+     {
+      "qubit": 25,
+      "quiet_free": 0.164,
+      "quiet_echo": 0.037,
+      "e0": 0.018,
+      "offset_khz": 79.2,
+      "waits_leak": [
+       0.021,
+       0.171,
+       0.474,
+       0.771
+      ]
+     },
+     {
+      "qubit": 32,
+      "quiet_free": 0.163,
+      "quiet_echo": 0.083,
+      "e0": 0.021,
+      "offset_khz": 60.8,
+      "waits_leak": [
+       0.023,
+       0.13,
+       0.306,
+       0.531
+      ]
+     },
+     {
+      "qubit": 41,
+      "quiet_free": 0.121,
+      "quiet_echo": 0.083,
+      "e0": 0.076,
+      "offset_khz": 31.8,
+      "waits_leak": [
+       0.08,
+       0.099,
+       0.157,
+       0.204
+      ]
+     },
+     {
+      "qubit": 49,
+      "quiet_free": 0.448,
+      "quiet_echo": 0.02,
+      "e0": 0.004,
+      "offset_khz": 136.0,
+      "waits_leak": [
+       0.011,
+       0.411,
+       0.89,
+       0.768
+      ]
+     },
+     {
+      "qubit": 53,
+      "quiet_free": 0.135,
+      "quiet_echo": 0.088,
+      "e0": 0.07,
+      "offset_khz": 30.8,
+      "waits_leak": [
+       0.077,
+       0.114,
+       0.145,
+       0.187
+      ]
+     },
+     {
+      "qubit": 61,
+      "quiet_free": 0.102,
+      "quiet_echo": 0.09,
+      "e0": 0.038,
+      "offset_khz": 36.0,
+      "waits_leak": [
+       0.044,
+       0.107,
+       0.14,
+       0.16
+      ]
+     },
+     {
+      "qubit": 70,
+      "quiet_free": 0.133,
+      "quiet_echo": 0.018,
+      "e0": 0.001,
+      "offset_khz": 62.5,
+      "waits_leak": [
+       0.002,
+       0.135,
+       0.31,
+       0.545
+      ]
+     },
+     {
+      "qubit": 75,
+      "quiet_free": 0.187,
+      "quiet_echo": 0.035,
+      "e0": 0.026,
+      "offset_khz": 51.8,
+      "waits_leak": [
+       0.028,
+       0.197,
+       0.212,
+       0.338
+      ]
+     },
+     {
+      "qubit": 82,
+      "quiet_free": 0.95,
+      "quiet_echo": 0.018,
+      "e0": 0.002,
+      "offset_khz": 290.5,
+      "waits_leak": [
+       0.002,
+       0.947,
+       0.106,
+       0.829
+      ]
+     },
+     {
+      "qubit": 126,
+      "quiet_free": 0.131,
+      "quiet_echo": 0.052,
+      "e0": 0.04,
+      "offset_khz": 61.2,
+      "waits_leak": [
+       0.039,
+       0.127,
+       0.322,
+       0.565
+      ]
+     }
+    ],
+    "ibm_kingston": [
+     {
+      "qubit": 45,
+      "quiet_free": 0.243,
+      "quiet_echo": 0.021,
+      "e0": 0.014,
+      "offset_khz": 23.0,
+      "waits_leak": [
+       0.021,
+       0.037,
+       0.066,
+       0.121
+      ]
+     },
+     {
+      "qubit": 78,
+      "quiet_free": 0.11,
+      "quiet_echo": 0.07,
+      "e0": 0.008,
+      "offset_khz": 27.2,
+      "waits_leak": [
+       0.007,
+       0.043,
+       0.068,
+       0.09
+      ]
+     },
+     {
+      "qubit": 120,
+      "quiet_free": 0.104,
+      "quiet_echo": 0.077,
+      "e0": 0.026,
+      "offset_khz": 18.5,
+      "waits_leak": [
+       0.023,
+       0.034,
+       0.053,
+       0.085
+      ]
+     },
+     {
+      "qubit": 149,
+      "quiet_free": 0.378,
+      "quiet_echo": 0.016,
+      "e0": 0.01,
+      "offset_khz": 79.5,
+      "waits_leak": [
+       0.01,
+       0.34,
+       0.415,
+       0.516
+      ]
+     }
+    ],
+    "ibm_marrakesh": [
+     {
+      "qubit": 78,
+      "quiet_free": 0.127,
+      "quiet_echo": 0.059,
+      "e0": 0.004,
+      "offset_khz": 51.0,
+      "waits_leak": [
+       0.01,
+       0.128,
+       0.213,
+       0.236
+      ]
+     },
+     {
+      "qubit": 81,
+      "quiet_free": 0.123,
+      "quiet_echo": 0.08,
+      "e0": 0.082,
+      "offset_khz": 35.8,
+      "waits_leak": [
+       0.06,
+       0.109,
+       0.155,
+       0.214
+      ]
+     },
+     {
+      "qubit": 138,
+      "quiet_free": 0.21,
+      "quiet_echo": 0.059,
+      "e0": 0.02,
+      "offset_khz": 86.5,
+      "waits_leak": [
+       0.028,
+       0.211,
+       0.536,
+       0.824
+      ]
+     }
+    ]
+   },
+   "echo cannot cancel": {
+    "ibm_fez": [
+     {
+      "qubit": 58,
+      "quiet_free": 0.108,
+      "quiet_echo": 0.104,
+      "e0": 0.083,
+      "offset_khz": null,
+      "waits_leak": [
+       0.08,
+       0.098,
+       0.118,
+       0.136
+      ]
+     },
+     {
+      "qubit": 65,
+      "quiet_free": 0.131,
+      "quiet_echo": 0.115,
+      "e0": 0.099,
+      "offset_khz": null,
+      "waits_leak": [
+       0.106,
+       0.129,
+       0.14,
+       0.134
+      ]
+     },
+     {
+      "qubit": 78,
+      "quiet_free": 0.126,
+      "quiet_echo": 0.115,
+      "e0": 0.025,
+      "offset_khz": null,
+      "waits_leak": [
+       0.008,
+       0.052,
+       0.049,
+       0.054
+      ]
+     },
+     {
+      "qubit": 149,
+      "quiet_free": 0.52,
+      "quiet_echo": 0.165,
+      "e0": 0.034,
+      "offset_khz": null,
+      "waits_leak": [
+       0.159,
+       0.491,
+       0.691,
+       0.315
+      ]
+     },
+     {
+      "qubit": 150,
+      "quiet_free": 0.163,
+      "quiet_echo": 0.153,
+      "e0": 0.003,
+      "offset_khz": null,
+      "waits_leak": [
+       0.004,
+       0.162,
+       0.234,
+       0.299
+      ]
+     }
+    ],
+    "ibm_marrakesh": [
+     {
+      "qubit": 26,
+      "quiet_free": 0.169,
+      "quiet_echo": 0.162,
+      "e0": 0.034,
+      "offset_khz": null,
+      "waits_leak": [
+       0.059,
+       0.18,
+       0.248,
+       0.296
+      ]
+     },
+     {
+      "qubit": 72,
+      "quiet_free": 0.18,
+      "quiet_echo": 0.153,
+      "e0": 0.052,
+      "offset_khz": null,
+      "waits_leak": [
+       0.031,
+       0.217,
+       0.284,
+       0.302
+      ]
+     },
+     {
+      "qubit": 100,
+      "quiet_free": 0.215,
+      "quiet_echo": 0.152,
+      "e0": 0.027,
+      "offset_khz": null,
+      "waits_leak": [
+       0.02,
+       0.107,
+       0.125,
+       0.166
+      ]
+     },
+     {
+      "qubit": 116,
+      "quiet_free": 0.212,
+      "quiet_echo": 0.161,
+      "e0": 0.067,
+      "offset_khz": null,
+      "waits_leak": [
+       0.065,
+       0.181,
+       0.212,
+       0.221
+      ]
+     }
+    ]
+   },
+   "crosstalk": {
+    "ibm_fez": [
+     {
+      "qubit": 62,
+      "quiet_free": 0.08,
+      "quiet_echo": 0.035,
+      "e0": 0.01,
+      "offset_khz": null,
+      "waits_leak": [
+       0.015,
+       0.09,
+       0.099,
+       0.133
+      ]
+     },
+     {
+      "qubit": 63,
+      "quiet_free": 0.093,
+      "quiet_echo": 0.068,
+      "e0": 0.049,
+      "offset_khz": null,
+      "waits_leak": [
+       0.06,
+       0.098,
+       0.134,
+       0.175
+      ]
+     },
+     {
+      "qubit": 93,
+      "quiet_free": 0.041,
+      "quiet_echo": 0.019,
+      "e0": 0.01,
+      "offset_khz": null,
+      "waits_leak": [
+       0.011,
+       0.044,
+       0.1,
+       0.162
+      ]
+     },
+     {
+      "qubit": 131,
+      "quiet_free": 0.084,
+      "quiet_echo": 0.084,
+      "e0": 0.073,
+      "offset_khz": null,
+      "waits_leak": [
+       0.077,
+       0.09,
+       0.13,
+       0.158
+      ]
+     }
+    ],
+    "ibm_kingston": [
+     {
+      "qubit": 101,
+      "quiet_free": 0.038,
+      "quiet_echo": 0.016,
+      "e0": 0.014,
+      "offset_khz": null,
+      "waits_leak": [
+       0.01,
+       0.037,
+       0.025,
+       0.038
+      ]
+     }
+    ],
+    "ibm_marrakesh": [
+     {
+      "qubit": 62,
+      "quiet_free": 0.098,
+      "quiet_echo": 0.077,
+      "e0": 0.038,
+      "offset_khz": null,
+      "waits_leak": [
+       0.043,
+       0.096,
+       0.107,
+       0.127
+      ]
+     }
+    ]
+   },
+   "fails with no wait": {
+    "ibm_kingston": [
+     {
+      "qubit": 130,
+      "quiet_free": 0.102,
+      "quiet_echo": 0.087,
+      "e0": 0.079,
+      "offset_khz": null,
+      "waits_leak": [
+       0.231,
+       0.215,
+       0.237,
+       0.24
+      ]
+     }
+    ]
+   }
+  },
+  "counts": {
+   "frequency drift": {
+    "ibm_fez": 11,
+    "ibm_kingston": 4,
+    "ibm_marrakesh": 3
+   },
+   "echo cannot cancel": {
+    "ibm_fez": 5,
+    "ibm_marrakesh": 4
+   },
+   "crosstalk": {
+    "ibm_fez": 4,
+    "ibm_kingston": 1,
+    "ibm_marrakesh": 1
+   },
+   "fails with no wait": {
+    "ibm_kingston": 1
+   }
+  },
+  "totals": {
+   "frequency drift": 18,
+   "echo cannot cancel": 9,
+   "crosstalk": 6,
+   "fails with no wait": 1
+  },
+  "phase_only_total": 34,
+  "drift_offsets_khz_range": [
+   18.5,
+   290.5
+  ],
+  "chip_qubits_with_wait_growth": {
+   "ibm_fez": {
+    "qubits_with_growth": 111,
+    "median_df_khz_of_those": 27.5
+   },
+   "ibm_kingston": {
+    "qubits_with_growth": 68,
+    "median_df_khz_of_those": 25.0
+   },
+   "ibm_marrakesh": {
+    "qubits_with_growth": 111,
+    "median_df_khz_of_those": 29.25
+   }
+  }
+ },
+ "phase6_qubits": {
+  "E46 ibm_fez q123": {
+   "flagged": false,
+   "leak": [
+    0.028564453125
+   ],
+   "e0": 0.0042,
+   "e1": 0.0085
+  },
+  "E46 ibm_marrakesh q39": {
+   "flagged": false,
+   "leak": [
+    0.114990234375,
+    0.106689453125
+   ],
+   "e0": 0.0444,
+   "e1": 0.0427
+  },
+  "E47 ibm_fez q123": {
+   "flagged": false,
+   "leak": [
+    0.03515625
+   ],
+   "e0": 0.0027,
+   "e1": 0.011
+  },
+  "E47 ibm_marrakesh q39": {
+   "flagged": true,
+   "leak": [
+    0.13916015625,
+    0.124755859375
+   ],
+   "e0": 0.0032,
+   "e1": 0.0823
+  }
+ },
+ "notes": [
+  "E49's prediction text says the targets were 'fez 11, kingston 4, marrakesh 3'; the committed code chose them by a fixed rule (E48 type 'own, echo fixes it'), which gave kingston 5 (including q130). Verdicts are unaffected.",
+  "The 'submitted_utc' stored in E46_hw_ibm_marrakesh is the time its results were fetched after a stuck queue; the job's creation time from IBM (in 'jobs') is used here.",
+  "Statuses in the kingston timeline use the 0.1.1 rules (borderline below max(0.15, flag line + 0.05)) for all four scans, so they compare alike."
+ ]
+}
