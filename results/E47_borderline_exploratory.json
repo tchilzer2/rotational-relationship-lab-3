@@ -1,0 +1,41 @@
+{
+ "ibm_fez": {
+  "changed": 17,
+  "changed_peak_leak_median": 0.138671875,
+  "changed_peak_below_015": 11,
+  "stable": 15,
+  "stable_min_leak_median": 0.16748046875,
+  "jaccard_all": 0.46875,
+  "strong_only_jaccard_exploratory": 0.5294117647058824,
+  "strong_counts": [
+   13,
+   13
+  ]
+ },
+ "ibm_kingston": {
+  "changed": 3,
+  "changed_peak_leak_median": 0.112548828125,
+  "changed_peak_below_015": 2,
+  "stable": 10,
+  "stable_min_leak_median": 0.2806396484375,
+  "jaccard_all": 0.7692307692307693,
+  "strong_only_jaccard_exploratory": 0.6666666666666666,
+  "strong_counts": [
+   9,
+   6
+  ]
+ },
+ "ibm_marrakesh": {
+  "changed": 23,
+  "changed_peak_leak_median": 0.16259765625,
+  "changed_peak_below_015": 9,
+  "stable": 17,
+  "stable_min_leak_median": 0.225341796875,
+  "jaccard_all": 0.425,
+  "strong_only_jaccard_exploratory": 0.4666666666666667,
+  "strong_counts": [
+   26,
+   18
+  ]
+ }
+}
