@@ -53,6 +53,17 @@ more than 0.05; witness-flagged qubits that the listed calibration calls healthy
 |---|---|---|
 | E47 | Per-qubit leak_raw correlates between the two scans with Pearson r >= 0.6, and the witness-flagged sets overlap with Jaccard >= 0.5 (when any flags exist). | r < 0.6 or Jaccard < 0.5 |
 
+## E50: the packaged tool on real hardware (Chilzer QPU Doctor 0.1.0, `cqd check ibm_kingston`)
+Written 2026-12-04 before the job. The released command, not the experiment scripts, scans ibm_kingston (8 circuits,
+4,096 shots, about 12 s). Compared with kingston's E46 scan (job dc9fa9caia7s73eppjr0): readout flags
+[92, 112, 113, 121, 127, 131, 146]; phase-only flags [45, 78, 101, 120, 130, 149].
+| ID | Prediction | Fails if |
+|---|---|---|
+| E50a | **It runs and reads the known answer.** All 156 qubits checked as sentinels; >= 80% of clean patches read class number 2; median distance from exact <= 0.10. | any qubit uncovered, < 80%, or > 0.10 |
+| E50b | **Same readout faults.** The doctor's readout faults overlap E46's readout flags with Jaccard >= 0.5. | Jaccard < 0.5 |
+| E50c | **Same per-qubit picture.** Per-qubit sentinel leak correlates with E46's (Pearson r >= 0.6). | r < 0.6 |
+| E50d | **Phase faults persist (in part).** At least 3 of E46's 6 phase-only qubits are not healthy again. Drifts were seen to wander within an hour, so this is the weakest prediction. | fewer than 3 |
+
 ## Budget
 IBM Open plan, rolling 28-day window: 178 s left on 2026-12-04. Estimated about 12–20 s per job (9 circuits x 4,096
 shots). Plan: E46 on 3 machines, then E47 on 3 machines, about 70–120 s in all, keeping a reserve.
