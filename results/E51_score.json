@@ -1,0 +1,80 @@
+{
+ "job_id": "dc9hiaso36ts73d2mge0",
+ "cqd_version": "0.1.1",
+ "E51a": {
+  "sentinels": 156,
+  "share_class2": 0.9751552795031055,
+  "median_tv": 0.0543429968001297,
+  "pearson_vs_E50": 0.906055808226259,
+  "pass": true
+ },
+ "E51b": {
+  "persistent": [
+   92,
+   112,
+   113,
+   121,
+   127,
+   130,
+   131,
+   146,
+   149
+  ],
+  "confirmed": [
+   92,
+   112,
+   113,
+   121,
+   127,
+   130,
+   131,
+   146,
+   149
+  ],
+  "pass": true
+ },
+ "E51c": {
+  "transient": [
+   6,
+   73,
+   87,
+   102
+  ],
+  "confirmed": [],
+  "pass": true
+ },
+ "confirmation": {
+  "previous_check": "2026-12-04T18:50:38Z",
+  "previous_job": "dc9gmrsaia7s73eps7b0",
+  "confirmed": [
+   92,
+   112,
+   113,
+   121,
+   127,
+   130,
+   131,
+   146,
+   149
+  ],
+  "both_checks": [
+   92,
+   112,
+   113,
+   121,
+   127,
+   130,
+   131,
+   146,
+   149
+  ],
+  "new": [],
+  "cleared": [
+   6,
+   73,
+   87,
+   102
+  ],
+  "watch": []
+ }
+}
