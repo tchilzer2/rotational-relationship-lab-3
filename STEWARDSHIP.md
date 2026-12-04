@@ -9,7 +9,8 @@ honest study, research use and non-commercial distribution are encouraged as a c
 Any commercial use of this work, or any income derived from it, requires a private written agreement with the author.
 
 — Thomas Michael Chilzer Jr. (LightSoldier7 / LS7). Thomas Michael Chilzer Jr. received no institutional funding for this
-work. The author declares no conflicts of interest. Correspondence: https://github.com/tchilzer2 · tchilzer2@gmail.com
+work. The author declares no conflicts of interest. Correspondence: https://github.com/tchilzer2 · tchilzer2@gmail.com · Discord: lightsoldier_
+(https://discord.com/users/885346186423320626)
 
 Adapted from the author's clause first published on April 14, 2026 (https://doi.org/10.5281/zenodo.19607560).
 
