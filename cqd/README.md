@@ -233,7 +233,8 @@ Every run leaves a report in `cqd_reports/<backend>/` (the JSON includes the job
 the provider's records). Share it, together with what you saw, as a GitHub issue at
 https://github.com/tchilzer2/rotational-relationship-lab-3/issues or in `#chip-reports` on the community server
 (https://discord.gg/TWa6tRzSux). Results that disagree with ours are just as welcome as results that agree: they are
-how the tool gets better. Contributors are credited by name in later releases (or not, if you prefer).
+how the tool gets better. **Every contributor is credited by name** (or anonymously, if you prefer) in
+[`CONTRIBUTIONS.md`](../CONTRIBUTIONS.md) and in the next release's notes.
 
 ## Limits (please read)
 
