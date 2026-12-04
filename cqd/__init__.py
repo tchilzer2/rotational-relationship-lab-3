@@ -5,4 +5,4 @@ Required Notice: Copyright (c) 2026 Thomas Michael Chilzer Jr. (https://github.c
 Required Notice: Licensed under the PolyForm Noncommercial License 1.0.0; commercial use requires a separate written
 agreement with the author.
 """
-__version__ = "0.1.0"
+__version__ = "0.1.1"

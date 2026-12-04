@@ -64,6 +64,19 @@ Written 2026-12-04 before the job. The released command, not the experiment scri
 | E50c | **Same per-qubit picture.** Per-qubit sentinel leak correlates with E46's (Pearson r >= 0.6). | r < 0.6 |
 | E50d | **Phase faults persist (in part).** At least 3 of E46's 6 phase-only qubits are not healthy again. Drifts were seen to wander within an hour, so this is the weakest prediction. | fewer than 3 |
 
+## E51: the final hardware test (Chilzer QPU Doctor 0.1.1 on ibm_kingston, the last 13 s of the plan)
+Written 2026-12-04 before the job. New in 0.1.1, from the E47 and E50 lessons: a **borderline** status (flagged, but
+below max(0.15, flag line + 0.05)), and the **two-check rule**: a qubit is *confirmed* if it is not healthy in both the
+previous and the latest check, or firmly faulty in the latest. The run is `cqd check ibm_kingston` with the E50 report
+(18:50 UTC) in place as the previous check, so the confirmation is computed by the released code itself.
+Kingston qubits not healthy in all three earlier scans (E46, E50, E47): **persistent** = [92, 112, 113, 121, 127, 130,
+131, 146, 149]. Flagged only at 18:50 (E50) and normal by 19:30 (E47): **transient** = [6, 73, 87, 102].
+| ID | Prediction | Fails if |
+|---|---|---|
+| E51a | **It still works.** All 156 qubits checked; >= 80% of clean patches read class number 2; median distance from exact <= 0.10; per-qubit leak correlates with E50 (r >= 0.6). | any uncovered, < 80%, > 0.10, or r < 0.6 |
+| E51b | **The rule keeps what lasts.** At least 7 of the 9 persistent qubits are confirmed. | fewer than 7 |
+| E51c | **The rule drops what passed.** At most 1 of the 4 transient qubits is confirmed. | 2 or more |
+
 ## Budget
 IBM Open plan, rolling 28-day window: 178 s left on 2026-12-04. Estimated about 12–20 s per job (9 circuits x 4,096
 shots). Plan: E46 on 3 machines, then E47 on 3 machines, about 70–120 s in all, keeping a reserve.

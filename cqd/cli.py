@@ -25,11 +25,15 @@ def _stamp():
     return time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
 
 
-def _latest(backend, kind="check"):
+def _reports(backend, kind="check"):
     d = OUT / backend
-    files = sorted(p for p in d.glob(f"{kind}_*.json")) if d.exists() else []
+    return sorted(d.glob(f"{kind}_*.json")) if d.exists() else []
+
+
+def _latest(backend, kind="check"):
+    files = _reports(backend, kind)
     if not files:
-        sys.exit(f"no {kind} report for {backend} in {d}; run `cqd {kind} {backend}` first")
+        sys.exit(f"no {kind} report for {backend} in {OUT / backend}; run `cqd {kind} {backend}` first")
     return files[-1]
 
 
@@ -69,6 +73,9 @@ def cmd_check(a, chip=None):
         counts, job_id, when = chip.sample(spec, a.shots), "synthetic", _stamp()
     rep = analysis.analyze_check(spec, counts, listed)
     rep.update(backend=name, job_id=job_id, finished_utc=when, shots=a.shots, spec=spec, cqd_version=__version__)
+    prev = _reports(name)
+    if prev:
+        rep["confirmation"] = analysis.confirm(json.loads(prev[-1].read_text()), rep)
     base = OUT / name / f"check_{_stamp()}"
     report.save(rep, base.with_suffix(".json"))
     report.save(dict(counts=counts), base.parent / (base.name.replace("check_", "rawcounts_") + ".json"))
@@ -118,10 +125,26 @@ def cmd_compare(a):
 
 
 def cmd_avoid(a):
-    rep = json.loads(Path(a.report or _latest(a.backend)).read_text())
-    bad = sorted(int(q) for q, v in rep["qubits"].items() if v["status"] in ("readout fault", "phase fault"))
-    print(f"# {rep['backend']} check of {rep['finished_utc']}: {len(bad)} qubits to avoid")
+    """Two-check rule: with two checks, avoid what both flag plus anything firmly faulty now; borderline-only qubits
+    go on a watch list. With one check, avoid the firm faults and watch the borderline ones."""
+    if a.report:
+        files = [Path(a.report)]
+    else:
+        files = _reports(a.backend)[-2:] or [_latest(a.backend)]
+    reps = [json.loads(f.read_text()) for f in files]
+    rep = reps[-1]
+    if len(reps) == 2:
+        c = analysis.confirm(reps[0], rep)
+        bad, watch = c["confirmed"], sorted(set(c["new"]) - set(c["confirmed"]))
+        basis = f"two checks ({reps[0]['finished_utc']} and {rep['finished_utc']})"
+    else:
+        st = analysis._status_now(rep)
+        bad = sorted(q for q, s in st.items() if s in ("readout fault", "phase fault"))
+        watch = sorted(q for q, s in st.items() if s == "borderline")
+        basis = f"one check ({rep['finished_utc']}); run another check to confirm"
+    print(f"# {rep['backend']}: {len(bad)} qubits to avoid, from {basis}")
     print(f"avoid = {bad}")
+    print(f"watch = {watch}   # flagged once or only just over the line")
     print("# e.g. keep these out of a Qiskit layout: choose initial_layout from qubits not in `avoid`")
     return bad
 
@@ -138,6 +161,8 @@ def cmd_monitor(a):
         rep = cmd_check(a)
         if prev is not None:
             c = analysis.compare(prev, rep)
+            if rep.get("confirmation"):
+                c["confirmed"] = rep["confirmation"]["confirmed"]
             print(f"[monitor] change since last check: new faults {c['new_faults']}, cleared {c['cleared']}, "
                   f"big moves {[m[0] for m in c['big_moves']]}, leak correlation {c['leak_correlation']}")
             with (OUT / rep["backend"] / "monitor_log.jsonl").open("a") as f:

@@ -10,6 +10,8 @@ from .engine import EXACT
 
 N = 4
 FLAG = 0.10            # leak / readout error at which a qubit is flagged
+STRONG = 0.15          # at or above this (or 0.05 above the chip's flag line) a flag is firm; below it, borderline.
+                       # Phase 7 (E47, E50): flags between the line and 0.15 often did not repeat an hour later.
 DT = 4e-9              # IBM Heron sample time (s); the job spec carries the backend's own value
 
 
@@ -48,6 +50,43 @@ def tv(a, b):
 
 # ---------------- check ----------------
 
+def strong_line(thr: float) -> float:
+    return max(STRONG, thr + 0.05)
+
+
+def classify(leak, e0, e1, thr) -> str:
+    """healthy / borderline / readout fault / phase fault / not covered, from a qubit's own numbers."""
+    ro = max(e0, e1)
+    if ro >= FLAG:
+        return "readout fault" if ro >= STRONG else "borderline"
+    if leak is None:
+        return "not covered"
+    if leak >= thr:
+        return "phase fault" if leak >= strong_line(thr) else "borderline"
+    return "healthy"
+
+
+def _status_now(rep: dict) -> dict:
+    """Statuses re-derived from each report's stored numbers with this version's rules, so reports of any version
+    compare alike."""
+    thr = rep["summary"]["flag_threshold"]
+    return {int(q): classify(v["leak"], v["e0"], v["e1"], thr) for q, v in rep["qubits"].items()}
+
+
+def confirm(previous: dict, latest: dict) -> dict:
+    """The two-check rule. A qubit is CONFIRMED if it is not healthy in both checks, or firmly faulty in the latest;
+    NEW if flagged now but healthy before; CLEARED if flagged before but healthy now."""
+    a, b = _status_now(previous), _status_now(latest)
+    bad = lambda s: s in ("borderline", "readout fault", "phase fault")
+    firm = lambda s: s in ("readout fault", "phase fault")
+    qs = sorted(set(a) & set(b))
+    return dict(previous_check=previous.get("finished_utc"), previous_job=previous.get("job_id"),
+                confirmed=[q for q in qs if (bad(a[q]) and bad(b[q])) or firm(b[q])],
+                both_checks=[q for q in qs if bad(a[q]) and bad(b[q])],
+                new=[q for q in qs if bad(b[q]) and not bad(a[q])],
+                cleared=[q for q in qs if bad(a[q]) and not bad(b[q])],
+                watch=[q for q in qs if b[q] == "borderline" and not bad(a[q])])
+
 def analyze_check(spec: dict, counts: dict, listed: dict | None = None) -> dict:
     n = spec["n"]
     mm = {int(k): v for k, v in spec["block_measmap"].items()}
@@ -70,11 +109,7 @@ def analyze_check(spec: dict, counts: dict, listed: dict | None = None) -> dict:
     qubits = {}
     for q in range(n):
         lk = float(np.mean(reads[q])) if reads[q] else None
-        status = "not covered"
-        if max(e0[q], e1[q]) >= FLAG:
-            status = "readout fault"
-        elif lk is not None:
-            status = "phase fault" if lk >= thr else "healthy"
+        status = classify(lk, float(e0[q]), float(e1[q]), thr)
         d = dict(status=status, leak=lk, leak_readings=reads[q], e0=float(e0[q]), e1=float(e1[q]))
         if listed and q in listed:
             d["listed_readout_error"] = listed[q].get("readout_error")
@@ -87,6 +122,7 @@ def analyze_check(spec: dict, counts: dict, listed: dict | None = None) -> dict:
         healthy=sum(v["status"] == "healthy" for v in qubits.values()),
         readout_faults=sorted(q for q, v in qubits.items() if v["status"] == "readout fault"),
         phase_faults=sorted(q for q, v in qubits.items() if v["status"] == "phase fault"),
+        borderline=sorted(q for q, v in qubits.items() if v["status"] == "borderline"),
         known_answer=dict(clean_patches=len(clean),
                           read_class_number_2=sum(1.5 <= p["class_number"] < 2.5 for p in clean),
                           median_tv=float(np.median([p["tv"] for p in clean])) if clean else None))
@@ -159,8 +195,9 @@ def compare(old: dict, new: dict) -> dict:
     o = {str(k): v for k, v in old["qubits"].items()}
     n = {str(k): v for k, v in new["qubits"].items()}
     keys = set(o) & set(n)
-    became = sorted(int(q) for q in keys if o[q]["status"] == "healthy" and n[q]["status"] != "healthy")
-    cleared = sorted(int(q) for q in keys if o[q]["status"] != "healthy" and n[q]["status"] == "healthy")
+    so, sn = _status_now(old), _status_now(new)
+    became = sorted(int(q) for q in keys if so[int(q)] == "healthy" and sn[int(q)] != "healthy")
+    cleared = sorted(int(q) for q in keys if so[int(q)] != "healthy" and sn[int(q)] == "healthy")
     moved = sorted(((int(q), o[q]["leak"], n[q]["leak"]) for q in keys if o[q]["leak"] is not None
                     and n[q]["leak"] is not None and abs(n[q]["leak"] - o[q]["leak"]) >= 0.10), key=lambda x: x[0])
     xs = [o[q]["leak"] for q in keys if o[q]["leak"] is not None and n[q]["leak"] is not None]

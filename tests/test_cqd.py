@@ -54,7 +54,8 @@ def test_demo_finds_and_explains_every_planted_fault():
     rep = analysis.analyze_check(spec, chip.sample(spec), chip.listed)
     s = rep["summary"]
     assert s["readout_faults"] == chip.planted["readout"]
-    assert s["phase_faults"] == sorted(chip.planted["drift"] + chip.planted["noise"] + chip.planted["crosstalk"])
+    flagged = sorted(s["phase_faults"] + s["borderline"])           # the mildest planted drift (60 kHz) is borderline
+    assert flagged == sorted(chip.planted["drift"] + chip.planted["noise"] + chip.planted["crosstalk"])
     ds = jobs.diagnose_spec("synthetic", chip.n, chip.edges, rep)
     d = analysis.analyze_diagnose(ds, chip.sample(ds))
     t = {int(q): v for q, v in d["targets"].items()}
@@ -68,8 +69,34 @@ def test_demo_finds_and_explains_every_planted_fault():
     assert c["new_faults"] == [] and c["cleared"] == []
 
 
+def test_borderline_and_two_check_rule():
+    thr = 0.10
+    assert analysis.classify(0.05, 0.01, 0.01, thr) == "healthy"
+    assert analysis.classify(0.12, 0.01, 0.01, thr) == "borderline"
+    assert analysis.classify(0.20, 0.01, 0.01, thr) == "phase fault"
+    assert analysis.classify(0.30, 0.12, 0.01, thr) == "borderline"       # readout just over the line
+    assert analysis.classify(0.30, 0.25, 0.01, thr) == "readout fault"
+    assert analysis.classify(None, 0.01, 0.01, thr) == "not covered"
+    mk = lambda d: dict(summary=dict(flag_threshold=thr), qubits={q: dict(leak=l, e0=0.01, e1=0.01) for q, l in d.items()})
+    first = mk({0: 0.05, 1: 0.12, 2: 0.12, 3: 0.30, 4: 0.30, 5: 0.05})
+    second = mk({0: 0.05, 1: 0.12, 2: 0.05, 3: 0.30, 4: 0.05, 5: 0.25})
+    c = analysis.confirm(first, second)
+    assert c["confirmed"] == [1, 3, 5]          # borderline twice; firm twice; firm now (new but firm)
+    assert c["cleared"] == [2, 4] and c["new"] == [5] and c["both_checks"] == [1, 3]
+
+
+def test_two_checks_of_the_demo_chip_confirm_the_planted_faults():
+    chip = SyntheticChip()
+    spec = jobs.check_spec("synthetic", chip.n, chip.edges)
+    r1 = analysis.analyze_check(spec, chip.sample(spec), chip.listed)
+    r2 = analysis.analyze_check(spec, chip.sample(spec), chip.listed)
+    planted = sorted(sum(chip.planted.values(), []))
+    assert analysis.confirm(r1, r2)["confirmed"] == planted
+
+
 if __name__ == "__main__":
     for t in (test_engine_matches_the_lab, test_patch_and_echo_patch_are_exact, test_quiet_waits_are_ideal_zero,
-              test_plan_covers_a_heavy_hex_chip, test_demo_finds_and_explains_every_planted_fault):
+              test_plan_covers_a_heavy_hex_chip, test_demo_finds_and_explains_every_planted_fault,
+              test_borderline_and_two_check_rule, test_two_checks_of_the_demo_chip_confirm_the_planted_faults):
         t()
         print("ok", t.__name__)

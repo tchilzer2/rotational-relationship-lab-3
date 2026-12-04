@@ -23,7 +23,7 @@ def check_circuits(spec: dict) -> dict:
 def diagnose_spec(name: str, n: int, edges, check_report: dict, extra=(), dt: float = 4e-9) -> dict:
     """Targets: the check's phase faults (plus any `extra` qubits). Their patches from the check are re-run."""
     q = check_report["qubits"]
-    targets = sorted({int(k) for k, v in q.items() if v["status"] == "phase fault"} | {int(x) for x in extra})
+    targets = sorted({int(k) for k, v in q.items() if v["status"] in ("phase fault", "borderline")} | {int(x) for x in extra})
     patch_of = {}
     for p in check_report["patches"]:
         patch_of.setdefault(int(p["sentinel"]), (int(p["sentinel"]), tuple(p["block"])))
