@@ -94,3 +94,26 @@ echo brings the leak below 0.10 (active_echo for "neighbours", quiet_echo for "o
 Exploratory: the count of each type (neighbours/own x echo fixes/does not), and the quiet map of all 156 qubits.
 
 **Budget:** about 17 s per machine (14 circuits x 4,096 shots on ibm_fez).
+
+---
+
+# E49: is the echo-fixable leak a frequency drift? (added after E48, before any E49 job; Thomas approved 2026-12-04)
+
+E48 found that most witness-only flags on ibm_fez and ibm_kingston come from the qubit itself (they leak just as much
+when every neighbour rests in |0>) and that a spin echo removes them. A steady frequency offset df between the qubit
+and its drive frame does exactly that; so could some gate errors. E49 separates the two.
+
+**Design** (`experiments/e49_drift.py`): every qubit, one colour class at a time, runs H, waits W, H, measure, at
+W = 0, 1.536, 3.072, 4.608 µs (8 circuits per machine, 4,096 shots; ibm_fez, ibm_kingston, ibm_marrakesh). Model for a
+steady offset: leak(W) = c + a sin^2(pi df W), c = leak(0), a = 1 − 2c. |df| is fitted from W = 1.536 and 3.072 µs
+(0–325 kHz; higher offsets alias into this range) and used to predict W = 4.608 µs.
+
+Targets: the qubits E48 typed "own, echo fixes it" (fez 11, kingston 4, marrakesh 3); controls: E48's controls.
+
+| ID | Prediction | Fails if |
+|---|---|---|
+| E49a | **The fault needs waiting time (drift, not a gate error).** >= 80% of the targets read leak(0) < 0.10, and >= 80% have a leak at some W > 0 that is more than 0.05 above leak(0). | either share < 80% |
+| E49b | **The sine law holds.** For >= 70% of the targets, the df fitted from the two middle waits predicts leak(4.608 µs) within 0.10. | < 70% |
+| E49c | **Controls stay clean** at every wait (all four below 0.10) for >= 90% of controls. | < 90% |
+
+Exploratory: the table of |df| in kHz per target, and how many of the 156 qubits per chip show a wait-dependent leak.

@@ -257,10 +257,12 @@ def ramsey_circuit(n_qubits: int, qubits: list, half_dt: int, echo: bool) -> Qua
     Ideal outcome 0 in both variants."""
     qc = QuantumCircuit(n_qubits, len(qubits))
     native_h(qc, qubits)
-    qc.delay(half_dt, qubits, unit="dt")
+    if half_dt:
+        qc.delay(half_dt, qubits, unit="dt")
     if echo:
         qc.x(qubits)
-    qc.delay(half_dt, qubits, unit="dt")
+    if half_dt:
+        qc.delay(half_dt, qubits, unit="dt")
     native_h(qc, qubits)
     qc.measure(qubits, range(len(qubits)))
     return qc
