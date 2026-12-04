@@ -206,6 +206,9 @@ tensored readout mitigation; symmetry verification; heavy-hex two-colouring; Qis
 
 * Three machines of one family (IBM Heron r2, 156 qubits) on one day. Other layouts are planned from the coupling map
   but untested on hardware.
+* The packaged `cqd diagnose` command has run on a simulated chip only; its measurements were run on hardware as E48
+  and E49. Confirmation and benchmarks on real machines by others are invited (`cqd/README.md`, "An open
+  invitation").
 * The sentinel sees phase errors and 0 → 1 readout errors; 1 → 0 errors are covered by the readout check in the same
   job.
 * A reading describes a qubit in its patch; beside a badly faulty qubit it can be inflated (section 4.4).

@@ -209,8 +209,10 @@ the rule for you.
 * **1 → 0 readout errors** do not show in the sentinel; they come from the readout circuits in the same job.
 * **Gate errors inside a block** are not assigned to individual qubits; the known-answer check tests them together.
 * **Between checks** the chip can change. Two checks, or `cqd monitor`, narrow that window but do not close it.
-* **Hardware tested:** IBM Heron r2 (156 qubits) only. Other chips are planned from their coupling map; the quiet
-  tests of `diagnose` need a coupling graph that splits into two groups of non-neighbours.
+* **Hardware tested:** IBM Heron r2 (156 qubits) only, and the packaged `diagnose` command on a simulated chip only
+  (its measurements were run on hardware as experiments E48 and E49). Other chips are planned from their coupling map;
+  the quiet tests of `diagnose` need a coupling graph that splits into two groups of non-neighbours. If you run on real
+  machines, please help confirm and benchmark it: see "An open invitation" in `cqd/README.md`.
 * **Not a quantum-advantage claim.** The answer is known in advance. That is what makes it a test.
 
 ---

@@ -216,6 +216,25 @@ Full record: [`RESULTS_PHASE7.md`](../RESULTS_PHASE7.md).
 as the Phase 7 hardware tests E48 and E49, which were run with the experiment scripts; the packaged `diagnose` command
 has been tested on the simulated chip only. `monitor` repeats `check`. `avoid` and `compare` read saved reports.
 
+### An open invitation: confirm it and benchmark it
+
+Our IBM Quantum time for this phase is used up, so the next hardware results have to come from you. If you run
+circuits on real machines, you can help settle what is still open:
+
+* **Run `cqd diagnose` on hardware** after a check, and see whether the causes and offsets it reports hold up (for
+  example, whether a qubit it calls a drift is fixed by dynamical decoupling, and whether the offset is stable).
+* **Run `cqd check` on other chips**: other IBM machines, other Heron revisions, other layouts. Does the known answer
+  still come out right (`known answer` near 100%), and does a second check confirm the same qubits?
+* **Benchmark it against your own experience**: do the qubits on the `avoid` list match the qubits that hurt your
+  circuits? Does keeping your layout off them improve your results, and by how much?
+* **Time it**: QPU seconds charged per check on your plan and machine.
+
+Every run leaves a report in `cqd_reports/<backend>/` (the JSON includes the job ID, so anyone can check it against
+the provider's records). Share it, together with what you saw, as a GitHub issue at
+https://github.com/tchilzer2/rotational-relationship-lab-3/issues or in `#chip-reports` on the community server
+(https://discord.gg/TWa6tRzSux). Results that disagree with ours are just as welcome as results that agree: they are
+how the tool gets better. Contributors are credited by name in later releases (or not, if you prefer).
+
 ## Limits (please read)
 
 * Tested on 156-qubit IBM Heron r2 chips. Other chips are planned from their coupling map but untested on hardware;
