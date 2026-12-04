@@ -163,6 +163,9 @@ listed T2 normal. Fitted offset: **Δf = 290.5 kHz**.
 | measured leak | 0.002 | 0.947 | 0.106 | 0.829 |
 | sin² law, Δf = 290.5 kHz (c = 0.002) | 0.002 | 0.970 | 0.112 | 0.763 |
 
+The offset was fitted from the 1.5 and 3.1 µs waits; the 4.6 µs value is a prediction, held out from the fit.
+![Four drift qubits against the steady-offset law](../charts/p7_drift_fringes.png)
+
 At 290 kHz the phase turns almost half a cycle in 1.5 µs (the qubit flips), almost a full cycle in 3.1 µs (it looks
 fine again), and about 1.3 cycles in 4.6 µs (mostly flipped again). A circuit that let this qubit idle for 1.5 µs got the wrong answer
 95% of the time. A check at a single wait of 3.1 µs would have passed it. That is why the doctor uses several waits.
@@ -186,6 +189,8 @@ rules of section 6; leak in brackets.
 | 130 | phase (0.58) | readout (0.54) | phase (0.56) | phase (0.48) |
 | 102 | healthy (0.05) | **phase (0.22)** | healthy (0.05) | healthy (0.06) |
 | 73 | healthy (0.06) | **readout (0.25)** | healthy (0.06) | healthy (0.04) |
+
+![The kingston timeline: the same 17 qubits in four checks](../charts/p7_kingston_timeline.png)
 
 Nine qubits (92, 112, 113, 121, 127, 130, 131, 146, 149) were faulty in all four scans. Four (6, 73, 87, 102) went bad
 together at 18:50 and were fine by 19:31. Qubit 73's readout error went 2% → 20% → 2%.

@@ -95,7 +95,7 @@ def leak_vs_readout():
         ax.plot(lim, lim, color=TEXT2, lw=1, ls="--", zorder=1)
         ax.axhline(r["witness_threshold"], color=TEXT2, lw=1, ls=":", zorder=1)
         ax.text(1.1e-3, r["witness_threshold"] * 1.08, "witness flag", fontsize=8, color=TEXT2)
-        ax.text(0.012, 0.0075, "dashed: leak = readout error", fontsize=8, color=TEXT2)
+        ax.text(0.13, 0.025, "dashed:" + chr(10) + "leak = readout error", fontsize=8, color=TEXT2)
         ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xlim(lim); ax.set_ylim(5e-3, 1.2)
         ax.set_xlabel("own readout check: P(read 1 | prepared 0)")
         ax.set_title(r["backend"], loc="left")

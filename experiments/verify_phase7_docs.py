@@ -16,7 +16,7 @@ from cqd.engine import EXACT, HIT, remainders  # noqa: E402
 
 A = json.load(open("results/PHASE7_final_analysis.json"))
 DOCS = {k: open(p, encoding="utf-8").read() for k, p in
-        dict(R="RESULTS_PHASE7.md", G="cqd/README.md", H="docs/HOW_IT_WORKS.md").items()}
+        dict(R="RESULTS_PHASE7.md", G="cqd/README.md", H="docs/HOW_IT_WORKS.md", M="README.md").items()}
 E51 = json.load(open(glob.glob("results/E51_cqd_kingston/check_*.json")[0]))
 fails, n = [], 0
 
@@ -196,6 +196,21 @@ claim("H", "| sign | " + " | ".join("−" if h < 0 else "+" for h in HIT) + " |"
 fr = lambda x: "0" if x < 1e-12 else f"{round(16 * x)}/16"
 claim("H", "| P(k) | " + " | ".join(fr(EXACT[k]) for k in range(0, 16, 2)) + " | **0** |", EXACT[1::2].max() < 1e-15)
 claim("H", "1/17 = 0." + "".join(str(10 * x // 17) for x in r17), pow(10, 8, 17) == 16)
+
+# --- top-level README and the E49b held-out prediction
+claim("M", f"{100 * r['class2_share'][0]:.1f}–100% of clean patches")
+claim("M", f"{C['phase_only_total']} qubits with clean readout")
+claim("M", f"{tot['frequency drift']} frequency drifts ({lo:.1f}–{hi:.1f} kHz off, cancelled by a spin echo), "
+           f"{tot['echo cannot cancel']} noise,\n  {tot['crosstalk']} crosstalk, {tot['fails with no wait']} failing")
+claim("M", f"**{v['total']} predictions, committed before their jobs: {v['passed']} passed, {v['failed']} failed.**")
+claim("M", f"{len(K['flagged_in_all'])} qubits were flagged in all four checks of the afternoon and "
+           f"{len(K['flagged_once']) + len(K['flagged_some'])}\n  came and went")
+E49 = {x["backend"]: x for x in json.load(open("results/E49_drift.json"))["runs"]}
+shares = [E49[m]["E49b"]["share_sine_predicts_last"] for m in ("ibm_fez", "ibm_kingston", "ibm_marrakesh")]
+claim("R", "within 0.10 for\n" + f"{100 * shares[0]:.0f}% (fez), {100 * shares[1]:.0f}% (kingston) and {100 * shares[2]:.0f}% (marrakesh)")
+p0, p149 = E49["ibm_fez"]["rows"]["0"], E49["ibm_kingston"]["rows"]["149"]
+claim("R", f"(predicted {p0['pred_last']:.2f} and {p149['pred_last']:.2f}, measured {p0['leak'][3]:.2f} and "
+           f"{p149['leak'][3]:.2f})", p0["resid_last"] > 0.10 and p149["resid_last"] > 0.10)
 
 print(f"{n} checks, {len(fails)} failed")
 for f in fails:

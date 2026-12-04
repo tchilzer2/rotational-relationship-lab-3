@@ -118,6 +118,8 @@ E48 re-ran them alone (every neighbour in |0⟩), with and without a spin echo; 
 | crosstalk | clean alone; flips only next to live gates | 4 | 1 | 1 | 6 |
 | fails with no wait | leaks already at W = 0 (kingston 130) | 0 | 1 | 0 | 1 |
 
+![Causes of the 34 phase-only flags, by chip](charts/p7_causes.png)
+
 The drifts follow the law of a steady frequency offset, leak(W) = c + a·sin²(π·Δf·W). Measured offsets:
 
 | Machine | Qubit | Δf (kHz) | leak at 0 / 1.5 / 3.1 / 4.6 µs |
@@ -129,9 +131,15 @@ The drifts follow the law of a steady frequency offset, leak(W) = c + a·sin²(�
 | fez | 25 | 79.2 | 0.021 / 0.171 / 0.474 / 0.771 |
 | fez | 0 | 78.2 | 0.017 / 0.232 / 0.441 / 0.502 |
 
-(All 18 are in the JSON. Offsets under about 30 kHz also absorb ordinary dephasing and are upper bounds.) fez qubit 82
-is the clearest: it flips almost completely after 1.5 µs, comes back at 3.1 µs and flips again at 4.6 µs, a full
+(All 18 are in the JSON. Offsets under about 30 kHz also absorb ordinary dephasing and are upper bounds.) Each offset
+is fitted from the 1.5 and 3.1 µs waits; the 4.6 µs wait is held out and predicted. The prediction was within 0.10 for
+73% (fez), 80% (kingston) and 67% (marrakesh) of the drift qubits (E49b); in the table above, fez 0 and kingston 149
+are misses (predicted 0.81 and 0.83, measured 0.50 and 0.52).
+
+On ibm_fez, qubit 82 is the clearest: it flips almost completely after 1.5 µs, comes back at 3.1 µs and flips again at 4.6 µs, a full
 fringe. Its readout is clean (e0 = 0.002), so a readout check passes it.
+
+![Four drift qubits against the steady-offset law](charts/p7_drift_fringes.png)
 
 ### 4.3 Qubits change within an hour (ibm_kingston, four scans)
 
@@ -157,6 +165,8 @@ Cells: status, sentinel leak.
 | 78 | **b 0.10** | · 0.05 | · 0.06 | · 0.04 | 17:15 only |
 | 120 | **b 0.11** | · 0.04 | · 0.09 | · 0.08 | 17:15 only |
 | 101 | b 0.11 | · 0.03 | b 0.11 | · 0.03 | see 4.4 |
+
+![The kingston timeline: the same 17 qubits in four checks](charts/p7_kingston_timeline.png)
 
 Two lessons went into the doctor (0.1.1): flags just over the line often do not repeat (**borderline**), and a single
 check is a snapshot (**the two-check rule**). In E47 the unrepeated flags peaked at a median leak of 0.139 (fez),

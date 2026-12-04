@@ -134,6 +134,8 @@ faults (orange: readout, green: phase, grey dashed: borderline).
 
 A qubit's health changes within the hour. On ibm_kingston we ran four whole-chip checks in 2.6 hours:
 
+![The kingston timeline: the same 17 qubits in four checks](../charts/p7_kingston_timeline.png)
+
 * 9 qubits were faulty in **all four**;
 * 8 were flagged in **only one or two**, including four (6, 73, 87, 102) that were bad at 18:50 and fine 40 minutes
   later. Qubit 73's readout error went 2% → 20% → 2%.
