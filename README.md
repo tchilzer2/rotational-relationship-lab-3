@@ -89,3 +89,7 @@ QPU Doctor*, v0.1.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.24847073 (see 
 
 Earlier parts: Part 1 (Phases 1–4) https://doi.org/10.5281/zenodo.24737534 · Part 2 (Phases 5–6)
 https://doi.org/10.5281/zenodo.24791734 · node constraints https://doi.org/10.5281/zenodo.24639104
+
+## Home
+
+The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
