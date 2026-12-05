@@ -3,7 +3,8 @@
 The following are trademarks of Thomas Michael Chilzer Jr.:
 
 - **Chilzer Labs™**: the home of his research labs
-- **Chilzer Quantum Lab™**
+- **Chilzer Quantum Labs™** and the **Chilzer Quantum Labs logo** (a standing wave of seven wavelengths in two phases,
+  around the 1/7 Signature, cradled by a gold C): the name and logo for all of his quantum work
 - **Chilzer State Engine™**
 - **Chilzer QPU Doctor™**
 - **Chilzer AI™**
