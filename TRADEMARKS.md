@@ -1,0 +1,28 @@
+# Trademarks
+
+**Chilzer Quantum Lab™**, **Chilzer State Engine™**, **Chilzer QPU Doctor™** and **Chilzer AI™** are trademarks of
+Thomas Michael Chilzer Jr.
+
+The licenses of this repository cover its code, documents and data. They do not grant any right to use these names.
+
+## You may
+
+- Refer to the work by name, truthfully: cite it, write about it, review it, benchmark against it, link to it.
+- Say that your project is based on it, for example: "based on the Chilzer QPU Doctor by Thomas Michael Chilzer Jr."
+
+## You may not
+
+- Use these names, or names confusingly like them, for your own product, fork, service, package, model or project.
+- Use them in a way that suggests the author made, approved or endorses your work when he did not.
+
+A fork or a modified copy needs its own name.
+
+## Scientific terms stay free
+
+The scientific terms of the research (planes, Hits, nodes, and the names of theorems, tests and experiments) are not
+trademarks. Use them freely, with a citation.
+
+## Permission
+
+To ask about any other use of the names, open an issue on GitHub (https://github.com/tchilzer2) or write on the
+LightSoldier7 Discord server (https://discord.gg/TWa6tRzSux).

@@ -4,7 +4,7 @@
 ibm_marrakesh), 2026-12-04 · DOI [10.5281/zenodo.24847073](https://doi.org/10.5281/zenodo.24847073)
 
 Phase 7 asked whether the Chilzer State Engine's built-in check can test a whole quantum chip, qubit by qubit, in one
-job. It can. The answer became software: the **Chilzer QPU Doctor** (`cqd`), per-qubit health and frequency-drift
+job. It can. The answer became software: the **Chilzer QPU Doctor™** (`cqd`), per-qubit health and frequency-drift
 monitoring for quantum processors, built on the Chilzer State Engine.
 
 ## The Chilzer QPU Doctor
@@ -93,3 +93,8 @@ https://doi.org/10.5281/zenodo.24791734 · node constraints https://doi.org/10.5
 ## Home
 
 The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
+
+
+## Trademarks
+
+Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
