@@ -6,7 +6,8 @@ The following are trademarks of Thomas Michael Chilzer Jr.:
 - **Chilzer Quantum Labs™** and the **Chilzer Quantum Labs logo** (a standing wave of seven wavelengths in two phases,
   around the 1/7 Signature, cradled by a gold C): the name and logo for all of his quantum work
 - **Chilzer State Engine™**
-- **Chilzer QPU Doctor™**
+- **Chilzer QPU Doctor™** and the **Chilzer QPU Doctor logo** (a patch of a qubit lattice with one flagged qubit being
+  probed, held by a gold C; the wordmark sets QPU in black and Doctor in white)
 - **Chilzer AI™**
 - **CAMI³™**, pronounced "CAMI-cubed" (written CAMI3 where a raised 3 is not available), and the **CAMI³ logo** (a cube
   with three circles, the three planes): the official name and logo for all of his CAMI projects

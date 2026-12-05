@@ -1,5 +1,10 @@
 # Rotational Relationship Lab, Part 3: the Chilzer State Engine (Phase 7) and the Chilzer QPU Doctor
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://quantum.chilzer.com/brand/chilzer-qpu-doctor-logo.png">
+  <img alt="Chilzer QPU Doctor" src="https://quantum.chilzer.com/brand/chilzer-qpu-doctor-logo-light.png" width="420">
+</picture>
+
 **Thomas Michael Chilzer Jr.** · written with Claude (Anthropic) · hardware: IBM Heron r2 (ibm_fez, ibm_kingston,
 ibm_marrakesh), 2026-12-04 · DOI [10.5281/zenodo.24847073](https://doi.org/10.5281/zenodo.24847073)
 
@@ -97,4 +102,4 @@ The home of this work is the **Chilzer Quantum Labs** at <https://quantum.chilze
 
 ## Trademarks
 
-Chilzer Labs™, Chilzer Quantum Labs™ and the Chilzer Quantum Labs logo, Chilzer State Engine™, Chilzer QPU Doctor™, Chilzer AI™, Chilzer Autonomous Mobile Intelligence™, CAMI³™, Context Attention Management Integrations™, Chilzer Cycles™, Rotational Relationship Lab™, Project White Hole™, LightSoldier7™ and the slogan Deciding Our Intent™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
+Chilzer Labs™, Chilzer Quantum Labs™ and the Chilzer Quantum Labs logo, Chilzer State Engine™, Chilzer QPU Doctor™ and the Chilzer QPU Doctor logo, Chilzer AI™, Chilzer Autonomous Mobile Intelligence™, CAMI³™, Context Attention Management Integrations™, Chilzer Cycles™, Rotational Relationship Lab™, Project White Hole™, LightSoldier7™ and the slogan Deciding Our Intent™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
