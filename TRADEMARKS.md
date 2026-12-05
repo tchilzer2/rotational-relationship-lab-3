@@ -7,8 +7,9 @@ The following are trademarks of Thomas Michael Chilzer Jr.:
 - **Chilzer State Engine™**
 - **Chilzer QPU Doctor™**
 - **Chilzer AI™**
-- **Chilzer Autonomous Mobile Intelligence™** and **CAMI³™** (written CAMI3 where a raised 3 is not available), the
-  umbrella name for his CAMI projects
+- **CAMI³™**, pronounced "CAMI-cubed" (written CAMI3 where a raised 3 is not available), and the **CAMI³ logo** (a cube
+  with three circles, the three planes): the official name and logo for all of his CAMI projects
+- **Chilzer Autonomous Mobile Intelligence™**, the name behind CAMI³
 - **Context Attention Management Integrations™**
 - **Chilzer Cycles™**
 - **Rotational Relationship Lab™**
