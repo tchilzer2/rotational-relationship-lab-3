@@ -97,4 +97,4 @@ The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer
 
 ## Trademarks
 
-Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
+Chilzer Labs™, Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™, Chilzer AI™, Chilzer Autonomous Mobile Intelligence™, CAMI³™, Context Attention Management Integrations™, Chilzer Cycles™, Rotational Relationship Lab™, Project White Hole™, LightSoldier7™ and the slogan Deciding Our Intent™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).

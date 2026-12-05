@@ -1,7 +1,20 @@
 # Trademarks
 
-**Chilzer Quantum Lab™**, **Chilzer State Engine™**, **Chilzer QPU Doctor™** and **Chilzer AI™** are trademarks of
-Thomas Michael Chilzer Jr.
+The following are trademarks of Thomas Michael Chilzer Jr.:
+
+- **Chilzer Labs™**: the home of his research labs
+- **Chilzer Quantum Lab™**
+- **Chilzer State Engine™**
+- **Chilzer QPU Doctor™**
+- **Chilzer AI™**
+- **Chilzer Autonomous Mobile Intelligence™** and **CAMI³™** (written CAMI3 where a raised 3 is not available), the
+  umbrella name for his CAMI projects
+- **Context Attention Management Integrations™**
+- **Chilzer Cycles™**
+- **Rotational Relationship Lab™**
+- **Project White Hole™**
+- **LightSoldier7™**
+- the slogan **Deciding Our Intent™**
 
 The licenses of this repository cover its code, documents and data. They do not grant any right to use these names.
 
