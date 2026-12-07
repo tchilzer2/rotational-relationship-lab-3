@@ -15,6 +15,7 @@ The following are trademarks of Thomas Michael Chilzer Jr.:
 - **CAMI³™**, pronounced "CAMI-cubed" (written CAMI3 where a raised 3 is not available), and the **CAMI³ logo** (a cube
   with three circles, the three planes, held by a gold C): the official name and logo for all of his CAMI projects
 - **Chilzer Autonomous Mobile Intelligence™**, the name behind CAMI³
+- the **CAMI Coin logo** (light rising from nowhere, held by a gold C): the design is claimed, not the word CAMI
 - **Context Attention Management Integrations™**
 - **Chilzer Cycles™**
 - **Rotational Relationship Lab™**
